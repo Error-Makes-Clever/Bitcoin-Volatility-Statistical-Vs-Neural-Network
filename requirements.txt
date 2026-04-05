@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+
+yfinance
+
+scikit-learn
+statsmodels
+arch
+
+tensorflow
+ipykernel
