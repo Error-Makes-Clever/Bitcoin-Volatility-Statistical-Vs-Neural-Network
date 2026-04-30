@@ -1,0 +1,571 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\@writefile{toc}{\contentsline {chapter}{Abstract}{5}{section*.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{List of Figures}{6}{section*.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{List of Tables}{12}{section*.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {1}Introduction}{21}{chapter.1}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\@writefile{toc}{\contentsline {section}{\numberline {1.1}Background and Motivation}{21}{section.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.2}Bitcoin as a Financial Asset}{21}{section.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.3}Importance of Volatility Forecasting}{22}{section.1.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.4}Types of Volatility}{23}{section.1.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.5}Research Objectives}{23}{section.1.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.6}Scope and Limitations}{24}{section.1.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.7}Organisation of the Report}{25}{section.1.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {2}Literature Review}{26}{chapter.2}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\@writefile{toc}{\contentsline {section}{\numberline {2.1}Volatility Modelling in Financial Markets}{26}{section.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.2}GARCH-Family Models}{27}{section.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.3}Neural Networks in Financial Forecasting}{28}{section.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.4}Bitcoin Volatility: Stylized Facts and Prior Studies}{29}{section.2.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.5}Comparison of Statistical and Deep Learning Approaches}{29}{section.2.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.6}Research Gap and Contribution}{30}{section.2.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {3}Data Description and Exploratory Analysis}{32}{chapter.3}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\@writefile{toc}{\contentsline {section}{\numberline {3.1}Data Source and Collection}{32}{section.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1.1}Bitcoin Price Data via \texttt  {yfinance}}{32}{subsection.3.1.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3.1}{\ignorespaces Bitcoin (BTC-USD) daily closing price on a logarithmic scale (September 2014 -- August 2021). The orange segment highlights the final 365 days of the sample.}}{32}{figure.caption.8}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{fig:btc_close}{{3.1}{32}{Bitcoin (BTC-USD) daily closing price on a logarithmic scale (September 2014 -- August 2021). The orange segment highlights the final 365 days of the sample}{figure.caption.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1.2}Sample Period and Frequency}{33}{subsection.3.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.2}Data Integrity Checks}{33}{section.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2.1}Missing Date Verification}{33}{subsection.3.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.3}Return Computation}{33}{section.3.3}\protected@file@percent }
+\newlabel{sec:returns}{{3.3}{33}{Return Computation}{section.3.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3.1}Daily Percentage Returns}{33}{subsection.3.3.1}\protected@file@percent }
+\newlabel{eq:pct_return}{{3.1}{33}{Daily Percentage Returns}{equation.3.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3.2}Log Returns}{34}{subsection.3.3.2}\protected@file@percent }
+\newlabel{eq:log_return}{{3.2}{34}{Log Returns}{equation.3.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3.3}Mathematical Relationship Between the Two Measures}{34}{subsection.3.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.4}Descriptive Statistics}{34}{section.3.4}\protected@file@percent }
+\newlabel{sec:desc_stats}{{3.4}{34}{Descriptive Statistics}{section.3.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3.1}{\ignorespaces Descriptive statistics for daily percentage returns and log returns (2,538 observations).}}{35}{table.caption.9}\protected@file@percent }
+\newlabel{tab:desc_stats}{{3.1}{35}{Descriptive statistics for daily percentage returns and log returns (2,538 observations)}{table.caption.9}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3.5}Distribution Analysis}{35}{section.3.5}\protected@file@percent }
+\newlabel{sec:dist}{{3.5}{35}{Distribution Analysis}{section.3.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3.2}{\ignorespaces Daily percentage returns (top row) and log returns (bottom row): time series (left) and empirical distributions compared with a fitted normal curve (right).}}{35}{figure.caption.10}\protected@file@percent }
+\newlabel{fig:returns_dist}{{3.2}{35}{Daily percentage returns (top row) and log returns (bottom row): time series (left) and empirical distributions compared with a fitted normal curve (right)}{figure.caption.10}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5.1}Skewness and Kurtosis}{36}{subsection.3.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5.2}Deviation from Normality}{36}{subsection.3.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5.3}Volatility Clustering in Returns}{36}{subsection.3.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.6}Realized Volatility Estimation}{37}{section.3.6}\protected@file@percent }
+\newlabel{sec:rv}{{3.6}{37}{Realized Volatility Estimation}{section.3.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.6.1}Definition and Formula}{37}{subsection.3.6.1}\protected@file@percent }
+\newlabel{eq:rv}{{3.3}{37}{Definition and Formula}{equation.3.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.6.2}Rolling Window Selection}{37}{subsection.3.6.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.6.3}Comparison Across Window Sizes (7, 30, 60, 180, 365 Days)}{38}{subsection.3.6.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3.3}{\ignorespaces Realized volatility computed with rolling windows of 7, 30 (selected), 60, 180, and 365 days. Shorter windows exhibit greater reactivity and noise; longer windows produce smoother but lagged estimates.}}{38}{figure.caption.11}\protected@file@percent }
+\newlabel{fig:rolling_windows}{{3.3}{38}{Realized volatility computed with rolling windows of 7, 30 (selected), 60, 180, and 365 days. Shorter windows exhibit greater reactivity and noise; longer windows produce smoother but lagged estimates}{figure.caption.11}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.6.4}Target Variable Construction}{39}{subsection.3.6.4}\protected@file@percent }
+\newlabel{sec:target}{{3.6.4}{39}{Target Variable Construction}{subsection.3.6.4}{}}
+\newlabel{eq:rv_future}{{3.7}{39}{Target Variable Construction}{equation.3.7}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3.4}{\ignorespaces Current realized volatility (grey dashed) and forward-shifted future volatility (crimson) over the full sample (top) and the final 365 days (bottom). The two series co-move closely, with differences concentrated at volatility turning points.}}{39}{figure.caption.12}\protected@file@percent }
+\newlabel{fig:current_vs_future}{{3.4}{39}{Current realized volatility (grey dashed) and forward-shifted future volatility (crimson) over the full sample (top) and the final 365 days (bottom). The two series co-move closely, with differences concentrated at volatility turning points}{figure.caption.12}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3.7}Temporal Patterns in Realized Volatility}{40}{section.3.7}\protected@file@percent }
+\newlabel{sec:temporal}{{3.7}{40}{Temporal Patterns in Realized Volatility}{section.3.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.7.1}Monthly Distribution}{40}{subsection.3.7.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3.5}{\ignorespaces Distribution of 30-day realized volatility by calendar month (2014--2021). The connected line traces monthly means. Extreme outliers in March and April reflect the COVID-19 crash of 2020.}}{40}{figure.caption.13}\protected@file@percent }
+\newlabel{fig:vol_by_month}{{3.5}{40}{Distribution of 30-day realized volatility by calendar month (2014--2021). The connected line traces monthly means. Extreme outliers in March and April reflect the COVID-19 crash of 2020}{figure.caption.13}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.7.2}Year-wise Distribution}{41}{subsection.3.7.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3.6}{\ignorespaces Year-wise distribution of 30-day realized volatility (2014--2021). The connected line traces annual means. Distinct low-volatility (2016, 2020) and high-volatility (2017, 2021) regimes are clearly visible.}}{41}{figure.caption.14}\protected@file@percent }
+\newlabel{fig:vol_by_year}{{3.6}{41}{Year-wise distribution of 30-day realized volatility (2014--2021). The connected line traces annual means. Distinct low-volatility (2016, 2020) and high-volatility (2017, 2021) regimes are clearly visible}{figure.caption.14}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.7.3}Distribution of Daily Realized Volatility}{42}{subsection.3.7.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3.7}{\ignorespaces Empirical distribution of 30-day daily realized volatility (histogram and kernel density) compared with a fitted normal distribution. The distribution is right-skewed with a heavy right tail.}}{42}{figure.caption.15}\protected@file@percent }
+\newlabel{fig:vol_dist}{{3.7}{42}{Empirical distribution of 30-day daily realized volatility (histogram and kernel density) compared with a fitted normal distribution. The distribution is right-skewed with a heavy right tail}{figure.caption.15}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {4}Methodology}{43}{chapter.4}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\@writefile{toc}{\contentsline {section}{\numberline {4.1}Problem Formulation}{43}{section.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1.1}Supervised Learning Framework}{43}{subsection.4.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1.2}Input and Target Variable Definition}{43}{subsection.4.1.2}\protected@file@percent }
+\newlabel{eq:input}{{4.1}{43}{Input and Target Variable Definition}{equation.4.1}{}}
+\newlabel{eq:target}{{4.2}{44}{Input and Target Variable Definition}{equation.4.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.2}Train--Validation--Test Split}{44}{section.4.2}\protected@file@percent }
+\newlabel{sec:split}{{4.2}{44}{Train--Validation--Test Split}{section.4.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.1}Splitting Strategy and Rationale}{44}{subsection.4.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.2}Temporal Boundaries}{45}{subsection.4.2.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4.1}{\ignorespaces Train--validation--test split boundaries.}}{45}{table.caption.16}\protected@file@percent }
+\newlabel{tab:split}{{4.1}{45}{Train--validation--test split boundaries}{table.caption.16}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.3}Split Proportions}{45}{subsection.4.2.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4.1}{\ignorespaces Future volatility ($y_t$) partitioned into training (blue), validation (orange), and test (green) sets, shown before scaling (top) and after MinMax scaling (bottom). The grey dashed line is the current volatility reference series.}}{45}{figure.caption.17}\protected@file@percent }
+\newlabel{fig:split_scaled}{{4.1}{45}{Future volatility ($y_t$) partitioned into training (blue), validation (orange), and test (green) sets, shown before scaling (top) and after MinMax scaling (bottom). The grey dashed line is the current volatility reference series}{figure.caption.17}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4.2}{\ignorespaces Train--validation--test split of scaled future volatility overlaid on the log return series (grey). Vertical dashed lines mark the training--validation and validation--test boundaries. The contrast between the smooth, structured volatility signal and the noisy return series motivates the use of realized volatility as the modelling target.}}{46}{figure.caption.18}\protected@file@percent }
+\newlabel{fig:split_returns}{{4.2}{46}{Train--validation--test split of scaled future volatility overlaid on the log return series (grey). Vertical dashed lines mark the training--validation and validation--test boundaries. The contrast between the smooth, structured volatility signal and the noisy return series motivates the use of realized volatility as the modelling target}{figure.caption.18}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.3}Data Preprocessing}{46}{section.4.3}\protected@file@percent }
+\newlabel{sec:scaling}{{4.3}{46}{Data Preprocessing}{section.4.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.1}Feature Normalization using MinMaxScaler}{46}{subsection.4.3.1}\protected@file@percent }
+\newlabel{eq:minmax}{{4.3}{46}{Feature Normalization using MinMaxScaler}{equation.4.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.2}Scaling Methodology and Justification}{47}{subsection.4.3.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4.3}{\ignorespaces Empirical distributions of current volatility (blue) and future volatility (orange) before scaling (left) and after MinMax scaling (right). The two distributions overlap almost completely in both cases, and the right-skewed shape is fully preserved by the linear transformation.}}{47}{figure.caption.19}\protected@file@percent }
+\newlabel{fig:scaling_dist}{{4.3}{47}{Empirical distributions of current volatility (blue) and future volatility (orange) before scaling (left) and after MinMax scaling (right). The two distributions overlap almost completely in both cases, and the right-skewed shape is fully preserved by the linear transformation}{figure.caption.19}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.4}Performance Metrics}{48}{section.4.4}\protected@file@percent }
+\newlabel{sec:metrics}{{4.4}{48}{Performance Metrics}{section.4.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.1}Root Mean Squared Error (RMSE)}{48}{subsection.4.4.1}\protected@file@percent }
+\newlabel{eq:rmse}{{4.4}{48}{Root Mean Squared Error (RMSE)}{equation.4.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.2}Root Mean Squared Percentage Error (RMSPE)}{48}{subsection.4.4.2}\protected@file@percent }
+\newlabel{eq:rmspe}{{4.5}{48}{Root Mean Squared Percentage Error (RMSPE)}{equation.4.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.3}Rationale for Prioritizing RMSPE}{49}{subsection.4.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {5}Statistical Models: Implementation and Results}{50}{chapter.5}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\@writefile{toc}{\contentsline {section}{\numberline {5.1}Baseline Models}{50}{section.5.1}\protected@file@percent }
+\newlabel{sec:baselines}{{5.1}{50}{Baseline Models}{section.5.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1.1}Mean Baseline}{50}{subsection.5.1.1}\protected@file@percent }
+\newlabel{eq:mean_baseline}{{5.1}{50}{Mean Baseline}{equation.5.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5.1}{\ignorespaces Mean Baseline validation forecast (orange horizontal line) against actual future volatility (blue) and current volatility input (grey). The constant prediction fails to track any regime change throughout the validation period.}}{50}{figure.caption.20}\protected@file@percent }
+\newlabel{fig:mean_baseline}{{5.1}{50}{Mean Baseline validation forecast (orange horizontal line) against actual future volatility (blue) and current volatility input (grey). The constant prediction fails to track any regime change throughout the validation period}{figure.caption.20}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.1}{\ignorespaces Mean Baseline performance on the validation set.}}{51}{table.caption.21}\protected@file@percent }
+\newlabel{tab:mean_baseline}{{5.1}{51}{Mean Baseline performance on the validation set}{table.caption.21}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1.2}Random Walk Naive Model}{51}{subsection.5.1.2}\protected@file@percent }
+\newlabel{eq:random_walk}{{5.2}{51}{Random Walk Naive Model}{equation.5.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5.2}{\ignorespaces Random Walk Naive validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The predicted series closely tracks the actual volatility with a small lag at turning points.}}{51}{figure.caption.22}\protected@file@percent }
+\newlabel{fig:random_walk}{{5.2}{51}{Random Walk Naive validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The predicted series closely tracks the actual volatility with a small lag at turning points}{figure.caption.22}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.2}{\ignorespaces Baseline model performance on the validation set.}}{52}{table.caption.23}\protected@file@percent }
+\newlabel{tab:baselines}{{5.2}{52}{Baseline model performance on the validation set}{table.caption.23}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.2}Pre-Estimation Diagnostics}{52}{section.5.2}\protected@file@percent }
+\newlabel{sec:pre_diagnostics}{{5.2}{52}{Pre-Estimation Diagnostics}{section.5.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.1}Stationarity Testing: Augmented Dickey--Fuller Test}{52}{subsection.5.2.1}\protected@file@percent }
+\newlabel{sec:adf}{{5.2.1}{52}{Stationarity Testing: Augmented Dickey--Fuller Test}{subsection.5.2.1}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.3}{\ignorespaces ADF test results for the return series.}}{53}{table.caption.24}\protected@file@percent }
+\newlabel{tab:adf}{{5.3}{53}{ADF test results for the return series}{table.caption.24}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.2}Autocorrelation Analysis: ACF and PACF of Returns}{53}{subsection.5.2.2}\protected@file@percent }
+\newlabel{sec:acf_returns}{{5.2.2}{53}{Autocorrelation Analysis: ACF and PACF of Returns}{subsection.5.2.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5.3}{\ignorespaces ACF (left) and PACF (right) of daily percentage returns on the training set. All autocorrelations beyond lag 0 lie within the 95\% confidence band, indicating no significant linear dependence in the mean.}}{53}{figure.caption.25}\protected@file@percent }
+\newlabel{fig:acf_returns}{{5.3}{53}{ACF (left) and PACF (right) of daily percentage returns on the training set. All autocorrelations beyond lag 0 lie within the 95\% confidence band, indicating no significant linear dependence in the mean}{figure.caption.25}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.4}{\ignorespaces Ljung--Box test for serial correlation in training returns.}}{54}{table.caption.26}\protected@file@percent }
+\newlabel{tab:ljungbox}{{5.4}{54}{Ljung--Box test for serial correlation in training returns}{table.caption.26}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.3}Justification for Direct GARCH Modelling}{54}{subsection.5.2.3}\protected@file@percent }
+\newlabel{sec:arima_redundancy}{{5.2.3}{54}{Justification for Direct GARCH Modelling}{subsection.5.2.3}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.5}{\ignorespaces ARIMA$(0,0,0)$ estimation results on the training set.}}{54}{table.caption.27}\protected@file@percent }
+\newlabel{tab:arima000}{{5.5}{54}{ARIMA$(0,0,0)$ estimation results on the training set}{table.caption.27}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5.4}{\ignorespaces Three-panel proof of ARIMA redundancy. \textit  {Top:} training returns with the ARIMA$(0,0,0)$ constant mean ($\approx 0.2296$). \textit  {Middle:} returns overlaid with ARIMA residuals --- the two series are visually indistinguishable. \textit  {Bottom:} difference between residuals and demeaned returns, bounded within $\pm 5 \times 10^{-6}$ (floating-point precision only).}}{55}{figure.caption.28}\protected@file@percent }
+\newlabel{fig:arima_redundancy}{{5.4}{55}{Three-panel proof of ARIMA redundancy. \textit {Top:} training returns with the ARIMA$(0,0,0)$ constant mean ($\approx 0.2296$). \textit {Middle:} returns overlaid with ARIMA residuals --- the two series are visually indistinguishable. \textit {Bottom:} difference between residuals and demeaned returns, bounded within $\pm 5 \times 10^{-6}$ (floating-point precision only)}{figure.caption.28}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.4}ARCH Effect Testing: Engle's LM Test}{55}{subsection.5.2.4}\protected@file@percent }
+\newlabel{sec:arch_test}{{5.2.4}{55}{ARCH Effect Testing: Engle's LM Test}{subsection.5.2.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.6}{\ignorespaces ARCH-LM test results on the training return series (5 lags).}}{56}{table.caption.29}\protected@file@percent }
+\newlabel{tab:arch_lm}{{5.6}{56}{ARCH-LM test results on the training return series (5 lags)}{table.caption.29}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.5}ACF and PACF of Squared Returns: GARCH Order Selection}{56}{subsection.5.2.5}\protected@file@percent }
+\newlabel{sec:acf_sq}{{5.2.5}{56}{ACF and PACF of Squared Returns: GARCH Order Selection}{subsection.5.2.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5.5}{\ignorespaces ACF (left) and PACF (right) of squared daily returns on the training set. A dominant significant spike at lag 1 is visible in both plots, with secondary spikes around lags 7--8 consistent with weekly cryptocurrency trading patterns. All remaining lags lie within the confidence band.}}{56}{figure.caption.30}\protected@file@percent }
+\newlabel{fig:acf_sq}{{5.5}{56}{ACF (left) and PACF (right) of squared daily returns on the training set. A dominant significant spike at lag 1 is visible in both plots, with secondary spikes around lags 7--8 consistent with weekly cryptocurrency trading patterns. All remaining lags lie within the confidence band}{figure.caption.30}{}}
+\gdef \LT@i {\LT@entry 
+    {1}{73.81947pt}\LT@entry 
+    {3}{74.9165pt}\LT@entry 
+    {1}{56.63893pt}\LT@entry 
+    {3}{38.76363pt}\LT@entry 
+    {1}{54.34723pt}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.3}Exploratory High-Order GARCH(7,7)}{57}{section.5.3}\protected@file@percent }
+\newlabel{sec:garch77}{{5.3}{57}{Exploratory High-Order GARCH(7,7)}{section.5.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3.1}Motivation and Findings}{57}{subsection.5.3.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5.7}{\ignorespaces GARCH$(7,7)$ parameter estimates on the training set. Only $\alpha _1$ is statistically significant; all remaining ARCH and GARCH terms are redundant.}}{57}{table.5.7}\protected@file@percent }
+\newlabel{tab:garch77}{{5.7}{57}{GARCH$(7,7)$ parameter estimates on the training set. Only $\alpha _1$ is statistically significant; all remaining ARCH and GARCH terms are redundant}{table.5.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3.2}Justification for Reduction to GARCH(1,1)}{58}{subsection.5.3.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5.8}{\ignorespaces Model comparison: GARCH$(1,1)$ vs GARCH$(7,7)$.}}{58}{table.caption.31}\protected@file@percent }
+\newlabel{tab:garch_comparison}{{5.8}{58}{Model comparison: GARCH$(1,1)$ vs GARCH$(7,7)$}{table.caption.31}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.4}GARCH(1,1) with Normal Distribution}{59}{section.5.4}\protected@file@percent }
+\newlabel{sec:garch11}{{5.4}{59}{GARCH(1,1) with Normal Distribution}{section.5.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.1}Model Specification}{59}{subsection.5.4.1}\protected@file@percent }
+\newlabel{eq:garch_mean}{{5.6}{59}{Model Specification}{equation.5.6}{}}
+\newlabel{eq:garch_var}{{5.7}{59}{Model Specification}{equation.5.7}{}}
+\newlabel{eq:garch_forecast}{{5.8}{59}{Model Specification}{equation.5.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.2}Parameter Estimates and Volatility Persistence}{59}{subsection.5.4.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5.9}{\ignorespaces GARCH$(1,1)$ estimation results on the training set (Normal distribution, Constant Mean).}}{60}{table.caption.32}\protected@file@percent }
+\newlabel{tab:garch11}{{5.9}{60}{GARCH$(1,1)$ estimation results on the training set (Normal distribution, Constant Mean)}{table.caption.32}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.3}Forecasting Strategy: Expanding Window}{60}{subsection.5.4.3}\protected@file@percent }
+\newlabel{eq:garch_pred}{{5.11}{60}{Forecasting Strategy: Expanding Window}{equation.5.11}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.4}Forecasting Results and Performance}{61}{subsection.5.4.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.6}{\ignorespaces GARCH$(1,1)$ analytical validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The predicted series is persistently 30--50\% below actual volatility throughout the validation period, reflecting systematic level undershoot caused by the Normal distribution assumption.}}{61}{figure.caption.33}\protected@file@percent }
+\newlabel{fig:garch11_val}{{5.6}{61}{GARCH$(1,1)$ analytical validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The predicted series is persistently 30--50\% below actual volatility throughout the validation period, reflecting systematic level undershoot caused by the Normal distribution assumption}{figure.caption.33}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.10}{\ignorespaces GARCH$(1,1)$ validation performance relative to baselines.}}{61}{table.caption.34}\protected@file@percent }
+\newlabel{tab:garch11_perf}{{5.10}{61}{GARCH$(1,1)$ validation performance relative to baselines}{table.caption.34}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.5}Residual Diagnostics}{62}{subsection.5.4.5}\protected@file@percent }
+\newlabel{sec:garch_resid}{{5.4.5}{62}{Residual Diagnostics}{subsection.5.4.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5.7}{\ignorespaces Distribution of GARCH$(1,1)$ standardized residuals $\hat  {\varepsilon }_t / \hat  {\sigma }_t$ compared with a fitted Normal distribution. The empirical KDE is sharply peaked at zero (leptokurtic) with substantially heavier tails than the Normal fit, confirming distributional misspecification.}}{62}{figure.caption.35}\protected@file@percent }
+\newlabel{fig:garch11_resid}{{5.7}{62}{Distribution of GARCH$(1,1)$ standardized residuals $\hat {\varepsilon }_t / \hat {\sigma }_t$ compared with a fitted Normal distribution. The empirical KDE is sharply peaked at zero (leptokurtic) with substantially heavier tails than the Normal fit, confirming distributional misspecification}{figure.caption.35}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.5}Sign Bias Test and Leverage Effect Assessment}{63}{section.5.5}\protected@file@percent }
+\newlabel{sec:sign_bias}{{5.5}{63}{Sign Bias Test and Leverage Effect Assessment}{section.5.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5.1}Test Methodology}{63}{subsection.5.5.1}\protected@file@percent }
+\newlabel{eq:sign_bias}{{5.12}{63}{Test Methodology}{equation.5.12}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5.2}Results}{63}{subsection.5.5.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.8}{\ignorespaces Sign Bias Test diagnostics. \textit  {Left:} squared standardized residuals coloured by shock direction---red and blue points are randomly interleaved with no systematic separation. \textit  {Centre:} mean squared residual after negative shocks ($1.0286$) versus positive shocks ($0.9702$)---a difference of only 6.0\%. \textit  {Right:} individual $p$-values for each bias component, all well above the $\alpha = 0.05$ threshold (dashed line).}}{63}{figure.caption.36}\protected@file@percent }
+\newlabel{fig:sign_bias}{{5.8}{63}{Sign Bias Test diagnostics. \textit {Left:} squared standardized residuals coloured by shock direction---red and blue points are randomly interleaved with no systematic separation. \textit {Centre:} mean squared residual after negative shocks ($1.0286$) versus positive shocks ($0.9702$)---a difference of only 6.0\%. \textit {Right:} individual $p$-values for each bias component, all well above the $\alpha = 0.05$ threshold (dashed line)}{figure.caption.36}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.11}{\ignorespaces Sign Bias Test results on GARCH$(1,1)$ standardized residuals.}}{64}{table.caption.37}\protected@file@percent }
+\newlabel{tab:sign_bias}{{5.11}{64}{Sign Bias Test results on GARCH$(1,1)$ standardized residuals}{table.caption.37}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5.3}Implications for Model Selection}{64}{subsection.5.5.3}\protected@file@percent }
+\gdef \LT@ii {\LT@entry 
+    {1}{73.81947pt}\LT@entry 
+    {3}{53.97192pt}\LT@entry 
+    {1}{56.63893pt}\LT@entry 
+    {3}{48.09698pt}\LT@entry 
+    {1}{54.34723pt}\LT@entry 
+    {1}{80.06252pt}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.6}GJR-GARCH(1,1,1) with Skewed Student-\textit  {t} Distribution}{65}{section.5.6}\protected@file@percent }
+\newlabel{sec:gjrgarch}{{5.6}{65}{GJR-GARCH(1,1,1) with Skewed Student-\textit {t} Distribution}{section.5.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.6.1}Model Specification}{65}{subsection.5.6.1}\protected@file@percent }
+\newlabel{eq:gjr_var}{{5.13}{65}{Model Specification}{equation.5.13}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.6.2}Parameter Estimates and Persistence}{65}{subsection.5.6.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5.12}{\ignorespaces GJR-GARCH$(1,1,1)$ estimation results (Skewed Student-$t$, Constant Mean).}}{65}{table.5.12}\protected@file@percent }
+\newlabel{tab:gjr}{{5.12}{65}{GJR-GARCH$(1,1,1)$ estimation results (Skewed Student-$t$, Constant Mean)}{table.5.12}{}}
+\gdef \LT@iii {\LT@entry 
+    {3}{151.35pt}\LT@entry 
+    {1}{125.40283pt}\LT@entry 
+    {1}{116.1806pt}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.6.3}Analytical Forecasting and Performance}{66}{subsection.5.6.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5.13}{\ignorespaces Cumulative validation performance up to GJR-GARCH.}}{66}{table.5.13}\protected@file@percent }
+\newlabel{tab:gjr_perf}{{5.13}{66}{Cumulative validation performance up to GJR-GARCH}{table.5.13}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5.9}{\ignorespaces GJR-GARCH$(1,1,1)$ analytical validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The forecast captures directional trends but systematically undershoots during high-volatility periods, a consequence of analytical convergence towards the unconditional variance.}}{67}{figure.caption.38}\protected@file@percent }
+\newlabel{fig:gjr_val}{{5.9}{67}{GJR-GARCH$(1,1,1)$ analytical validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The forecast captures directional trends but systematically undershoots during high-volatility periods, a consequence of analytical convergence towards the unconditional variance}{figure.caption.38}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.7}TARCH(1,1) with Skewed Student-\textit  {t} Distribution}{67}{section.5.7}\protected@file@percent }
+\newlabel{sec:tarch}{{5.7}{67}{TARCH(1,1) with Skewed Student-\textit {t} Distribution}{section.5.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.7.1}Model Specification}{67}{subsection.5.7.1}\protected@file@percent }
+\newlabel{eq:tarch_var}{{5.15}{68}{Model Specification}{equation.5.15}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.7.2}Parameter Estimates}{68}{subsection.5.7.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5.14}{\ignorespaces TARCH$(1,1)$ estimation results (Skewed Student-$t$, Constant Mean).}}{68}{table.caption.39}\protected@file@percent }
+\newlabel{tab:tarch11}{{5.14}{68}{TARCH$(1,1)$ estimation results (Skewed Student-$t$, Constant Mean)}{table.caption.39}{}}
+\gdef \LT@iv {\LT@entry 
+    {3}{92.45197pt}\LT@entry 
+    {3}{117.8753pt}\LT@entry 
+    {3}{159.23044pt}\LT@entry 
+    {1}{0.0pt}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.7.3}Bootstrap vs Simulation Forecasting}{69}{subsection.5.7.3}\protected@file@percent }
+\newlabel{eq:bootstrap}{{5.16}{69}{Bootstrap vs Simulation Forecasting}{equation.5.16}{}}
+\newlabel{eq:simulation}{{5.17}{69}{Bootstrap vs Simulation Forecasting}{equation.5.17}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.15}{\ignorespaces Bootstrap vs Simulation forecasting comparison for TARCH$(1,1)$.}}{69}{table.5.15}\protected@file@percent }
+\newlabel{tab:bs_vs_sim}{{5.15}{69}{Bootstrap vs Simulation forecasting comparison for TARCH$(1,1)$}{table.5.15}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.7.4}Forecasting Results and Performance Comparison}{70}{subsection.5.7.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.10}{\ignorespaces Bootstrap TARCH$(1,1)$ validation forecast (orange) against actual future volatility (blue). The forecast is more reactive than GJR-GARCH, tracking high-volatility episodes in early and mid-2021 with greater amplitude.}}{70}{figure.caption.40}\protected@file@percent }
+\newlabel{fig:tarch_bs}{{5.10}{70}{Bootstrap TARCH$(1,1)$ validation forecast (orange) against actual future volatility (blue). The forecast is more reactive than GJR-GARCH, tracking high-volatility episodes in early and mid-2021 with greater amplitude}{figure.caption.40}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5.11}{\ignorespaces Simulation TARCH$(1,1)$ validation forecast (orange). The forecast is visually similar to the bootstrap method but slightly smoother, with marginally more attenuation at volatility peaks.}}{70}{figure.caption.41}\protected@file@percent }
+\newlabel{fig:tarch_sim}{{5.11}{70}{Simulation TARCH$(1,1)$ validation forecast (orange). The forecast is visually similar to the bootstrap method but slightly smoother, with marginally more attenuation at volatility peaks}{figure.caption.41}{}}
+\gdef \LT@v {\LT@entry 
+    {3}{171.75531pt}\LT@entry 
+    {1}{125.40283pt}\LT@entry 
+    {1}{116.1806pt}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.16}{\ignorespaces Cumulative validation performance including TARCH$(1,1)$ variants.}}{71}{table.5.16}\protected@file@percent }
+\newlabel{tab:tarch_perf}{{5.16}{71}{Cumulative validation performance including TARCH$(1,1)$ variants}{table.5.16}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.8}TARCH Hyperparameter Tuning}{72}{section.5.8}\protected@file@percent }
+\newlabel{sec:tarch_tuning}{{5.8}{72}{TARCH Hyperparameter Tuning}{section.5.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.8.1}Grid Search over (p, q, o) Combinations}{72}{subsection.5.8.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.12}{\ignorespaces TARCH hyperparameter tuning across 18 $(p,q,o)$ combinations. \textit  {Top:} Log-Likelihood. \textit  {Middle:} BIC. \textit  {Bottom:} Validation RMSPE. The orange dashed vertical line marks the optimal configuration TARCH$(1,2,0)$, which achieves the best RMSPE ($0.1977$) and simultaneously the lowest BIC ($10628.5$).}}{72}{figure.caption.42}\protected@file@percent }
+\newlabel{fig:tarch_tuning}{{5.12}{72}{TARCH hyperparameter tuning across 18 $(p,q,o)$ combinations. \textit {Top:} Log-Likelihood. \textit {Middle:} BIC. \textit {Bottom:} Validation RMSPE. The orange dashed vertical line marks the optimal configuration TARCH$(1,2,0)$, which achieves the best RMSPE ($0.1977$) and simultaneously the lowest BIC ($10628.5$)}{figure.caption.42}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.8.2}Selection Criteria: RMSPE, BIC, and Log-Likelihood}{73}{subsection.5.8.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.8.3}Optimal Configuration: TARCH(1,2,0)}{73}{subsection.5.8.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.9}Final Statistical Model: AVGARCH(1,2) / TARCH(1,2,0)}{74}{section.5.9}\protected@file@percent }
+\newlabel{sec:final_tarch}{{5.9}{74}{Final Statistical Model: AVGARCH(1,2) / TARCH(1,2,0)}{section.5.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.9.1}Model Classification and Parameter Estimates}{74}{subsection.5.9.1}\protected@file@percent }
+\newlabel{eq:avgarch12}{{5.18}{74}{Model Classification and Parameter Estimates}{equation.5.18}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.17}{\ignorespaces AVGARCH$(1,2)$ / TARCH$(1,2,0)$ estimation results (Skewed Student-$t$, Constant Mean, training set).}}{75}{table.caption.43}\protected@file@percent }
+\newlabel{tab:avgarch}{{5.17}{75}{AVGARCH$(1,2)$ / TARCH$(1,2,0)$ estimation results (Skewed Student-$t$, Constant Mean, training set)}{table.caption.43}{}}
+\gdef \LT@vi {\LT@entry 
+    {3}{155.34995pt}\LT@entry 
+    {1}{60.84724pt}\LT@entry 
+    {3}{56.25002pt}\LT@entry 
+    {3}{56.25002pt}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.18}{\ignorespaces Information criteria across all GARCH-family models.}}{76}{table.5.18}\protected@file@percent }
+\newlabel{tab:model_progression}{{5.18}{76}{Information criteria across all GARCH-family models}{table.5.18}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.9.2}Validation Forecast Performance}{76}{subsection.5.9.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.13}{\ignorespaces Bootstrap TARCH$(1,2,0)$ validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The forecast achieves good directional and level accuracy throughout the validation period, with occasional overshooting at sharp peaks due to bootstrap resampling variability.}}{76}{figure.caption.44}\protected@file@percent }
+\newlabel{fig:tarch120_val}{{5.13}{76}{Bootstrap TARCH$(1,2,0)$ validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The forecast achieves good directional and level accuracy throughout the validation period, with occasional overshooting at sharp peaks due to bootstrap resampling variability}{figure.caption.44}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.19}{\ignorespaces Complete validation performance leaderboard for all statistical models.}}{77}{table.caption.45}\protected@file@percent }
+\newlabel{tab:stat_leaderboard}{{5.19}{77}{Complete validation performance leaderboard for all statistical models}{table.caption.45}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.9.3}Validation and Test Set Performance}{77}{subsection.5.9.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.14}{\ignorespaces AVGARCH$(1,2)$ forecast over the most recent 365 days (validation and test combined). The orange forecast closely tracks the blue target across both volatility cycles visible in the window---the rising phase of late 2020 to early 2021 and the declining phase from mid-2021. The green shaded region marks the 30-day test set.}}{77}{figure.caption.46}\protected@file@percent }
+\newlabel{fig:tarch120_365}{{5.14}{77}{AVGARCH$(1,2)$ forecast over the most recent 365 days (validation and test combined). The orange forecast closely tracks the blue target across both volatility cycles visible in the window---the rising phase of late 2020 to early 2021 and the declining phase from mid-2021. The green shaded region marks the 30-day test set}{figure.caption.46}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5.15}{\ignorespaces AVGARCH$(1,2)$ actual vs predicted volatility across the full sample (train, validation, test). Training in-sample conditional volatility (green) tracks the actual series (blue) closely throughout 2014--2020. Out-of-sample validation (orange) and test (purple) forecasts continue to track well, with the test period showing tighter alignment than the validation window.}}{78}{figure.caption.47}\protected@file@percent }
+\newlabel{fig:tarch120_full}{{5.15}{78}{AVGARCH$(1,2)$ actual vs predicted volatility across the full sample (train, validation, test). Training in-sample conditional volatility (green) tracks the actual series (blue) closely throughout 2014--2020. Out-of-sample validation (orange) and test (purple) forecasts continue to track well, with the test period showing tighter alignment than the validation window}{figure.caption.47}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.20}{\ignorespaces AVGARCH$(1,2)$ test set performance.}}{79}{table.caption.48}\protected@file@percent }
+\newlabel{tab:avgarch_test}{{5.20}{79}{AVGARCH$(1,2)$ test set performance}{table.caption.48}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.9.4}Scaling Considerations in GARCH Evaluation}{79}{subsection.5.9.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.10}Summary of Statistical Model Results}{79}{section.5.10}\protected@file@percent }
+\newlabel{sec:stat_summary}{{5.10}{79}{Summary of Statistical Model Results}{section.5.10}{}}
+\gdef \LT@vii {\LT@entry 
+    {3}{155.34995pt}\LT@entry 
+    {1}{84.34033pt}\LT@entry 
+    {1}{75.1181pt}\LT@entry 
+    {3}{137.02664pt}}
+\@writefile{lot}{\contentsline {table}{\numberline {5.21}{\ignorespaces Complete statistical model leaderboard (Validation RMSPE, ascending). Test metrics shown for the final model only.}}{80}{table.5.21}\protected@file@percent }
+\newlabel{tab:stat_final}{{5.21}{80}{Complete statistical model leaderboard (Validation RMSPE, ascending). Test metrics shown for the final model only}{table.5.21}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {6}Neural Network Models: Implementation and Results}{81}{chapter.6}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\@writefile{toc}{\contentsline {section}{\numberline {6.1}Motivation for Neural Networks}{81}{section.6.1}\protected@file@percent }
+\newlabel{sec:nn_motivation}{{6.1}{81}{Motivation for Neural Networks}{section.6.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.2}Input Construction and Forecasting Framework}{82}{section.6.2}\protected@file@percent }
+\newlabel{sec:nn_framework}{{6.2}{82}{Input Construction and Forecasting Framework}{section.6.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.2.1}\texttt  {windowed\_dataset()} Function}{82}{subsection.6.2.1}\protected@file@percent }
+\newlabel{eq:window}{{6.1}{82}{\texttt {windowed\_dataset()} Function}{equation.6.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.2.2}\texttt  {forecast()} and \texttt  {forecast\_multi()} Functions}{82}{subsection.6.2.2}\protected@file@percent }
+\newlabel{eq:forecast_start}{{6.3}{82}{\texttt {forecast()} and \texttt {forecast\_multi()} Functions}{equation.6.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.2.3}Scaling with \texttt  {scaler\_vol}}{83}{subsection.6.2.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.1}{\ignorespaces Key design decisions in the neural network forecasting pipeline.}}{83}{table.caption.49}\protected@file@percent }
+\newlabel{tab:nn_design}{{6.1}{83}{Key design decisions in the neural network forecasting pipeline}{table.caption.49}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.3}Simple Fully Connected Network (Linear Regression Baseline)}{83}{section.6.3}\protected@file@percent }
+\newlabel{sec:fcn}{{6.3}{83}{Simple Fully Connected Network (Linear Regression Baseline)}{section.6.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.3.1}Architecture and Training}{83}{subsection.6.3.1}\protected@file@percent }
+\newlabel{eq:fcn}{{6.4}{84}{Architecture and Training}{equation.6.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.2}{\ignorespaces Simple Fully Connected Network architecture.}}{84}{table.caption.50}\protected@file@percent }
+\newlabel{tab:fcn_arch}{{6.2}{84}{Simple Fully Connected Network architecture}{table.caption.50}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.1}{\ignorespaces Simple FCN learning curves. Both Train MSE and Val MSE collapse sharply in the first 5 epochs and stabilise near zero, indicating fast and clean convergence. Train and Val MSE remain closely aligned throughout---no overfitting. Train RMSPE plateaus near $1.0$ throughout, reflecting the unscaled training target artefact rather than poor model performance.}}{84}{figure.caption.51}\protected@file@percent }
+\newlabel{fig:fcn_learning}{{6.1}{84}{Simple FCN learning curves. Both Train MSE and Val MSE collapse sharply in the first 5 epochs and stabilise near zero, indicating fast and clean convergence. Train and Val MSE remain closely aligned throughout---no overfitting. Train RMSPE plateaus near $1.0$ throughout, reflecting the unscaled training target artefact rather than poor model performance}{figure.caption.51}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.3.2}Validation Forecast and Performance}{85}{subsection.6.3.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.2}{\ignorespaces Simple FCN validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The linear model tracks all major regime transitions but is noisier than actual volatility, reflecting direct weighting of short-term fluctuations in \texttt  {vol\_current}.}}{85}{figure.caption.52}\protected@file@percent }
+\newlabel{fig:fcn_val}{{6.2}{85}{Simple FCN validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The linear model tracks all major regime transitions but is noisier than actual volatility, reflecting direct weighting of short-term fluctuations in \texttt {vol\_current}}{figure.caption.52}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.3}{\ignorespaces Simple FCN validation performance relative to benchmarks.}}{85}{table.caption.53}\protected@file@percent }
+\newlabel{tab:fcn_perf}{{6.3}{85}{Simple FCN validation performance relative to benchmarks}{table.caption.53}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.4}Univariate LSTM --- 1 Layer (20 Units)}{86}{section.6.4}\protected@file@percent }
+\newlabel{sec:lstm1}{{6.4}{86}{Univariate LSTM --- 1 Layer (20 Units)}{section.6.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.1}LSTM Theory}{86}{subsection.6.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.2}Architecture and Training Configuration}{87}{subsection.6.4.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.4}{\ignorespaces Univariate LSTM-1 (20 units) architecture.}}{87}{table.caption.54}\protected@file@percent }
+\newlabel{tab:lstm1_arch}{{6.4}{87}{Univariate LSTM-1 (20 units) architecture}{table.caption.54}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.3}Training Behaviour}{87}{subsection.6.4.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.3}{\ignorespaces LSTM-1 learning curves. Early stopping triggers at approximately 37 epochs. Train MSE collapses in the first 5 epochs; Val MSE follows more slowly, plateauing near $1.4 \times 10^{-4}$---indicating genuine generalisation. Train RMSPE plateaus near $1.05$--$1.10$ throughout (unscaled artefact). Val RMSPE settles around $0.40$--$0.45$, well below Train RMSPE---the inversion is expected since post-scaling RMSPE is evaluated on the held-out set.}}{87}{figure.caption.55}\protected@file@percent }
+\newlabel{fig:lstm1_learning}{{6.3}{87}{LSTM-1 learning curves. Early stopping triggers at approximately 37 epochs. Train MSE collapses in the first 5 epochs; Val MSE follows more slowly, plateauing near $1.4 \times 10^{-4}$---indicating genuine generalisation. Train RMSPE plateaus near $1.05$--$1.10$ throughout (unscaled artefact). Val RMSPE settles around $0.40$--$0.45$, well below Train RMSPE---the inversion is expected since post-scaling RMSPE is evaluated on the held-out set}{figure.caption.55}{}}
+\gdef \LT@viii {\LT@entry 
+    {3}{173.82751pt}\LT@entry 
+    {1}{125.40283pt}\LT@entry 
+    {1}{116.1806pt}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.4}Validation Forecast and Performance}{88}{subsection.6.4.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.4}{\ignorespaces LSTM-1 validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The model produces a smooth, lagged version of actual volatility, correctly identifying directional regime changes but reacting 2--4 weeks behind actual turning points.}}{88}{figure.caption.56}\protected@file@percent }
+\newlabel{fig:lstm1_val}{{6.4}{88}{LSTM-1 validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The model produces a smooth, lagged version of actual volatility, correctly identifying directional regime changes but reacting 2--4 weeks behind actual turning points}{figure.caption.56}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.5}{\ignorespaces LSTM-1 validation performance relative to benchmarks.}}{88}{table.6.5}\protected@file@percent }
+\newlabel{tab:lstm1_perf}{{6.5}{88}{LSTM-1 validation performance relative to benchmarks}{table.6.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.5}Univariate 2-Layer Bidirectional LSTM (32/16 Units)}{89}{section.6.5}\protected@file@percent }
+\newlabel{sec:lstm2}{{6.5}{89}{Univariate 2-Layer Bidirectional LSTM (32/16 Units)}{section.6.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.5.1}Architecture and Design Rationale}{89}{subsection.6.5.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.6}{\ignorespaces Univariate 2-Layer BiLSTM (32/16 units) architecture.}}{90}{table.caption.57}\protected@file@percent }
+\newlabel{tab:lstm2_arch}{{6.6}{90}{Univariate 2-Layer BiLSTM (32/16 units) architecture}{table.caption.57}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.5.2}Training Behaviour}{90}{subsection.6.5.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.5}{\ignorespaces 2-Layer BiLSTM learning curves. Early stopping triggers at approximately 38 epochs. Train MSE drops sharply in epochs 1--3 and stabilises near zero; Val MSE follows but plateaus near $1.5 \times 10^{-4}$, producing a slightly larger train/val MSE gap than LSTM-1---a mild hint of overfitting at this parameter count without regularisation. Val RMSPE settles in the $0.38$--$0.42$ range, modestly lower than LSTM-1's $0.40$--$0.45$.}}{90}{figure.caption.58}\protected@file@percent }
+\newlabel{fig:lstm2_learning}{{6.5}{90}{2-Layer BiLSTM learning curves. Early stopping triggers at approximately 38 epochs. Train MSE drops sharply in epochs 1--3 and stabilises near zero; Val MSE follows but plateaus near $1.5 \times 10^{-4}$, producing a slightly larger train/val MSE gap than LSTM-1---a mild hint of overfitting at this parameter count without regularisation. Val RMSPE settles in the $0.38$--$0.42$ range, modestly lower than LSTM-1's $0.40$--$0.45$}{figure.caption.58}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.5.3}Validation Forecast and Performance}{91}{subsection.6.5.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.6}{\ignorespaces 2-Layer BiLSTM validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The forecast is qualitatively near-identical to LSTM-1: a smooth, lagged version of actual volatility with the same characteristic 2--4 week delay at turning points. The October 2020 dip and the peaks of early 2021 remain underforecast.}}{91}{figure.caption.59}\protected@file@percent }
+\newlabel{fig:lstm2_val}{{6.6}{91}{2-Layer BiLSTM validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The forecast is qualitatively near-identical to LSTM-1: a smooth, lagged version of actual volatility with the same characteristic 2--4 week delay at turning points. The October 2020 dip and the peaks of early 2021 remain underforecast}{figure.caption.59}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.7}{\ignorespaces Cumulative NN performance leaderboard through LSTM-2.}}{91}{table.caption.60}\protected@file@percent }
+\newlabel{tab:lstm2_perf}{{6.7}{91}{Cumulative NN performance leaderboard through LSTM-2}{table.caption.60}{}}
+\gdef \LT@ix {\LT@entry 
+    {3}{252.17671pt}\LT@entry 
+    {1}{95.2361pt}\LT@entry 
+    {1}{79.14449pt}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.6}Conv1D + 2-Layer Bidirectional LSTM}{92}{section.6.6}\protected@file@percent }
+\newlabel{sec:conv1d_lstm}{{6.6}{92}{Conv1D + 2-Layer Bidirectional LSTM}{section.6.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.6.1}Architecture and Motivation}{92}{subsection.6.6.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.8}{\ignorespaces Conv1D + 2-Layer BiLSTM architecture.}}{92}{table.6.8}\protected@file@percent }
+\newlabel{tab:lstm3_arch}{{6.8}{92}{Conv1D + 2-Layer BiLSTM architecture}{table.6.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.6.2}Training Behaviour}{93}{subsection.6.6.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.7}{\ignorespaces Conv1D + BiLSTM learning curves. Early stopping at approximately 40 epochs. Val MSE plateaus at $1.6$--$1.9 \times 10^{-4}$, higher and more erratic than LSTM-2's $\approx 1.5 \times 10^{-4}$. Val RMSPE shows notably more epoch-to-epoch variance than prior models, indicating instability introduced by the Conv1D + ReLU combination.}}{93}{figure.caption.61}\protected@file@percent }
+\newlabel{fig:lstm3_learning}{{6.7}{93}{Conv1D + BiLSTM learning curves. Early stopping at approximately 40 epochs. Val MSE plateaus at $1.6$--$1.9 \times 10^{-4}$, higher and more erratic than LSTM-2's $\approx 1.5 \times 10^{-4}$. Val RMSPE shows notably more epoch-to-epoch variance than prior models, indicating instability introduced by the Conv1D + ReLU combination}{figure.caption.61}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.6.3}Performance and Failure Analysis}{93}{subsection.6.6.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.8}{\ignorespaces Conv1D + BiLSTM validation forecast (orange). The forecast starts from a severely depressed level near $0.06$ in August 2020 and slowly rises throughout the validation period, peaking near $0.45$ approximately 4--6 weeks after the actual peaks. The entire forecast is a heavily smoothed, lagged, and level-shifted version of the actual volatility series.}}{94}{figure.caption.62}\protected@file@percent }
+\newlabel{fig:lstm3_val}{{6.8}{94}{Conv1D + BiLSTM validation forecast (orange). The forecast starts from a severely depressed level near $0.06$ in August 2020 and slowly rises throughout the validation period, peaking near $0.45$ approximately 4--6 weeks after the actual peaks. The entire forecast is a heavily smoothed, lagged, and level-shifted version of the actual volatility series}{figure.caption.62}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.9}{\ignorespaces Cumulative NN performance leaderboard through Conv1D + BiLSTM.}}{94}{table.caption.63}\protected@file@percent }
+\newlabel{tab:lstm3_perf}{{6.9}{94}{Cumulative NN performance leaderboard through Conv1D + BiLSTM}{table.caption.63}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.7}Learning Rate Tuning with SGD Optimiser}{95}{section.6.7}\protected@file@percent }
+\newlabel{sec:sgd_lr}{{6.7}{95}{Learning Rate Tuning with SGD Optimiser}{section.6.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.7.1}LR Finder Methodology}{95}{subsection.6.7.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.9}{\ignorespaces LR Finder plot: Training MSE (blue, left axis) and Training RMSPE (orange, right axis) as a function of learning rate on a logarithmic scale. Both metrics decline steeply in the region $10^{-5}$--$10^{-4}$---the optimal gradient descent zone. Above $10^{-1}$ both metrics spike erratically, indicating loss landscape destabilisation. The selected LR of $1.78 \times 10^{-1}$ (vertical line) sits at the instability boundary rather than the steepest descent region.}}{95}{figure.caption.64}\protected@file@percent }
+\newlabel{fig:lr_finder}{{6.9}{95}{LR Finder plot: Training MSE (blue, left axis) and Training RMSPE (orange, right axis) as a function of learning rate on a logarithmic scale. Both metrics decline steeply in the region $10^{-5}$--$10^{-4}$---the optimal gradient descent zone. Above $10^{-1}$ both metrics spike erratically, indicating loss landscape destabilisation. The selected LR of $1.78 \times 10^{-1}$ (vertical line) sits at the instability boundary rather than the steepest descent region}{figure.caption.64}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.7.2}Training Instability and Performance Degradation}{96}{subsection.6.7.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.10}{\ignorespaces SGD BiLSTM learning curves at lr $= 1.78 \times 10^{-1}$. Val MSE shows large epoch-to-epoch spikes throughout, never stabilising. Val RMSPE oscillates between $0.38$ and $0.63$---no clean convergence. Train MSE remains much higher ($\approx 1.5 \times 10^{-4}$) than Adam-optimised equivalents ($\approx 6 \times 10^{-5}$), confirming inefficient in-sample fitting at this LR.}}{96}{figure.caption.65}\protected@file@percent }
+\newlabel{fig:sgd_learning}{{6.10}{96}{SGD BiLSTM learning curves at lr $= 1.78 \times 10^{-1}$. Val MSE shows large epoch-to-epoch spikes throughout, never stabilising. Val RMSPE oscillates between $0.38$ and $0.63$---no clean convergence. Train MSE remains much higher ($\approx 1.5 \times 10^{-4}$) than Adam-optimised equivalents ($\approx 6 \times 10^{-5}$), confirming inefficient in-sample fitting at this LR}{figure.caption.65}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.11}{\ignorespaces SGD BiLSTM validation forecast (orange). The forecast is severely amplitude-compressed: it rises only to approximately $0.31$--$0.34$ versus actual peaks near $0.55$, an attenuation of approximately $45\%$. The model has learned the directional shape of volatility cycles but not their magnitude, a direct consequence of the weights oscillating around rather than settling into the loss minimum.}}{96}{figure.caption.66}\protected@file@percent }
+\newlabel{fig:sgd_val}{{6.11}{96}{SGD BiLSTM validation forecast (orange). The forecast is severely amplitude-compressed: it rises only to approximately $0.31$--$0.34$ versus actual peaks near $0.55$, an attenuation of approximately $45\%$. The model has learned the directional shape of volatility cycles but not their magnitude, a direct consequence of the weights oscillating around rather than settling into the loss minimum}{figure.caption.66}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.10}{\ignorespaces Cumulative NN performance leaderboard through SGD experiment.}}{97}{table.caption.67}\protected@file@percent }
+\newlabel{tab:sgd_perf}{{6.10}{97}{Cumulative NN performance leaderboard through SGD experiment}{table.caption.67}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.7.3}Summary of Univariate LSTM Results}{97}{subsection.6.7.3}\protected@file@percent }
+\gdef \LT@x {\LT@entry 
+    {5}{78.19604pt}\LT@entry 
+    {5}{144.51253pt}\LT@entry 
+    {1}{196.9429pt}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.11}{\ignorespaces Summary of univariate LSTM architectures.}}{98}{table.caption.68}\protected@file@percent }
+\newlabel{tab:univ_summary}{{6.11}{98}{Summary of univariate LSTM architectures}{table.caption.68}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.8}Multivariate Feature Engineering}{98}{section.6.8}\protected@file@percent }
+\newlabel{sec:mv_feat}{{6.8}{98}{Multivariate Feature Engineering}{section.6.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.8.1}Feature Set: Construction and Rationale}{98}{subsection.6.8.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.12}{\ignorespaces Multivariate feature set construction and rationale.}}{98}{table.6.12}\protected@file@percent }
+\newlabel{tab:features}{{6.12}{98}{Multivariate feature set construction and rationale}{table.6.12}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.8.2}Feature Analysis and Distributional Properties}{99}{subsection.6.8.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.12}{\ignorespaces Feature-wise time series (left) and empirical distributions (right) for all four input features. \textit  {HL\_sprd:} stationary-looking, mean-reverting around $-3$, with volatility clustering. \textit  {CO\_sprd:} near-zero mean, leptokurtic with heavy tails. \textit  {Volume:} strongly trending upward from $\approx 16$ (2014) to $\approx 25$ (2021), with a bimodal distribution reflecting the structural shift in institutional participation around 2017--2018. \textit  {vol\_current:} regime-switching, right-skewed, with a long tail at $0.10$ from the March 2020 COVID crash.}}{100}{figure.caption.69}\protected@file@percent }
+\newlabel{fig:features}{{6.12}{100}{Feature-wise time series (left) and empirical distributions (right) for all four input features. \textit {HL\_sprd:} stationary-looking, mean-reverting around $-3$, with volatility clustering. \textit {CO\_sprd:} near-zero mean, leptokurtic with heavy tails. \textit {Volume:} strongly trending upward from $\approx 16$ (2014) to $\approx 25$ (2021), with a bimodal distribution reflecting the structural shift in institutional participation around 2017--2018. \textit {vol\_current:} regime-switching, right-skewed, with a long tail at $0.10$ from the March 2020 COVID crash}{figure.caption.69}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.8.3}\texttt  {forecast\_multi()} and Input Construction}{100}{subsection.6.8.3}\protected@file@percent }
+\newlabel{eq:mv_window}{{6.11}{101}{\texttt {forecast\_multi()} and Input Construction}{equation.6.11}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.9}Multivariate 2-Layer Bidirectional LSTM with Dropout}{101}{section.6.9}\protected@file@percent }
+\newlabel{sec:lstm5}{{6.9}{101}{Multivariate 2-Layer Bidirectional LSTM with Dropout}{section.6.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.9.1}Architecture with BatchNormalization}{101}{subsection.6.9.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.13}{\ignorespaces MV 2-Layer BiLSTM with Dropout (LSTM-5) architecture.}}{101}{table.caption.70}\protected@file@percent }
+\newlabel{tab:lstm5_arch}{{6.13}{101}{MV 2-Layer BiLSTM with Dropout (LSTM-5) architecture}{table.caption.70}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.9.2}Training Behaviour and In-Sample Fit}{102}{subsection.6.9.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.13}{\ignorespaces LSTM-5 learning curves. Early stopping at approximately 55 epochs---the longest training run so far. Train MSE and Val MSE collapse in epochs 1--5 and then track each other tightly through epoch 55, indicating Dropout is effectively preventing overfitting. Train RMSPE starts at $\approx 3.0$ (higher than univariate models due to mixed-scale unscaled inputs) before decaying to $\approx 1.1$. No train/val divergence is observed.}}{102}{figure.caption.71}\protected@file@percent }
+\newlabel{fig:lstm5_learning}{{6.13}{102}{LSTM-5 learning curves. Early stopping at approximately 55 epochs---the longest training run so far. Train MSE and Val MSE collapse in epochs 1--5 and then track each other tightly through epoch 55, indicating Dropout is effectively preventing overfitting. Train RMSPE starts at $\approx 3.0$ (higher than univariate models due to mixed-scale unscaled inputs) before decaying to $\approx 1.1$. No train/val divergence is observed}{figure.caption.71}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.9.3}Validation Performance --- First Model to Beat TARCH Benchmark}{103}{subsection.6.9.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.14}{\ignorespaces LSTM-5 validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The forecast achieves materially reduced lag and amplitude suppression compared to all prior LSTM models. The rising regime from November 2020, the January--March 2021 peak ($\approx 0.47$ vs actual $\approx 0.55$), and the May--July 2021 second spike ($\approx 0.49$ vs actual $\approx 0.59$) are all tracked with better fidelity than any previous architecture.}}{103}{figure.caption.72}\protected@file@percent }
+\newlabel{fig:lstm5_val}{{6.14}{103}{LSTM-5 validation forecast (orange) against actual future volatility (blue) and current volatility input (grey). The forecast achieves materially reduced lag and amplitude suppression compared to all prior LSTM models. The rising regime from November 2020, the January--March 2021 peak ($\approx 0.47$ vs actual $\approx 0.55$), and the May--July 2021 second spike ($\approx 0.49$ vs actual $\approx 0.59$) are all tracked with better fidelity than any previous architecture}{figure.caption.72}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.14}{\ignorespaces LSTM-5 validation performance relative to benchmarks and prior NNs.}}{103}{table.caption.73}\protected@file@percent }
+\newlabel{tab:lstm5_perf}{{6.14}{103}{LSTM-5 validation performance relative to benchmarks and prior NNs}{table.caption.73}{}}
+\gdef \LT@xi {\LT@entry 
+    {5}{143.7849pt}\LT@entry 
+    {1}{95.2361pt}\LT@entry 
+    {1}{79.14449pt}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.10}Multivariate 3-Layer Bidirectional LSTM (64/32/16 Units)}{104}{section.6.10}\protected@file@percent }
+\newlabel{sec:lstm6}{{6.10}{104}{Multivariate 3-Layer Bidirectional LSTM (64/32/16 Units)}{section.6.10}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.10.1}Architecture and Depth Extension}{104}{subsection.6.10.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.15}{\ignorespaces MV 3-Layer BiLSTM (LSTM-6) architecture.}}{104}{table.6.15}\protected@file@percent }
+\newlabel{tab:lstm6_arch}{{6.15}{104}{MV 3-Layer BiLSTM (LSTM-6) architecture}{table.6.15}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.10.2}Training Behaviour and Performance Regression}{104}{subsection.6.10.2}\protected@file@percent }
+\gdef \LT@xii {\LT@entry 
+    {5}{197.9306pt}\LT@entry 
+    {1}{125.40283pt}\LT@entry 
+    {1}{116.1806pt}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.16}{\ignorespaces LSTM-6 performance showing depth-induced regression from LSTM-5.}}{105}{table.6.16}\protected@file@percent }
+\newlabel{tab:lstm6_perf}{{6.16}{105}{LSTM-6 performance showing depth-induced regression from LSTM-5}{table.6.16}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.15}{\ignorespaces LSTM-6 learning curves. Early stopping at approximately 51 epochs. Train MSE and Val MSE collapse rapidly by epoch 3 and track closely thereafter, with one notable Val RMSPE spike near epoch 38 (a single outlier gradient batch, not a persistent divergence). Training dynamics are healthy and near-identical to LSTM-5 despite $4.4\times $ more parameters, confirming Dropout(0.1) is preventing overfitting at this depth.}}{105}{figure.caption.74}\protected@file@percent }
+\newlabel{fig:lstm6_learning}{{6.15}{105}{LSTM-6 learning curves. Early stopping at approximately 51 epochs. Train MSE and Val MSE collapse rapidly by epoch 3 and track closely thereafter, with one notable Val RMSPE spike near epoch 38 (a single outlier gradient batch, not a persistent divergence). Training dynamics are healthy and near-identical to LSTM-5 despite $4.4\times $ more parameters, confirming Dropout(0.1) is preventing overfitting at this depth}{figure.caption.74}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.16}{\ignorespaces LSTM-6 validation forecast (orange). Directionally correct throughout but with marginally more amplitude suppression than LSTM-5: the January--March 2021 peak reaches only $\approx 0.42$ vs actual $\approx 0.55$ (LSTM-5 reached $\approx 0.47$), and the May--July 2021 second spike peaks at $\approx 0.44$ vs LSTM-5's $\approx 0.49$.}}{105}{figure.caption.75}\protected@file@percent }
+\newlabel{fig:lstm6_val}{{6.16}{105}{LSTM-6 validation forecast (orange). Directionally correct throughout but with marginally more amplitude suppression than LSTM-5: the January--March 2021 peak reaches only $\approx 0.42$ vs actual $\approx 0.55$ (LSTM-5 reached $\approx 0.47$), and the May--July 2021 second spike peaks at $\approx 0.44$ vs LSTM-5's $\approx 0.49$}{figure.caption.75}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.11}Multivariate 4-Layer Bidirectional LSTM (128/64/32/16 Units)}{106}{section.6.11}\protected@file@percent }
+\newlabel{sec:lstm7}{{6.11}{106}{Multivariate 4-Layer Bidirectional LSTM (128/64/32/16 Units)}{section.6.11}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.11.1}Over-Parameterisation and Diminishing Returns}{106}{subsection.6.11.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.17}{\ignorespaces MV 4-Layer BiLSTM (LSTM-7) architecture.}}{106}{table.caption.76}\protected@file@percent }
+\newlabel{tab:lstm7_arch}{{6.17}{106}{MV 4-Layer BiLSTM (LSTM-7) architecture}{table.caption.76}{}}
+\gdef \LT@xiii {\LT@entry 
+    {5}{158.16101pt}\LT@entry 
+    {1}{50.04726pt}\LT@entry 
+    {1}{56.06116pt}\LT@entry 
+    {1}{84.34033pt}\LT@entry 
+    {1}{104.22781pt}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.11.2}Training Behaviour and Performance Regression}{107}{subsection.6.11.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.17}{\ignorespaces LSTM-7 learning curves. Early stopping at approximately 40 epochs---the fastest of the multivariate models, a warning sign rather than a positive indicator. Train MSE collapses to near-zero by epoch 3 (rapid memorisation). The train/val MSE gap is wider than LSTM-5 despite Dropout(0.1), confirming the 352K-parameter model is beginning to overfit on 2,078 training samples. Val RMSPE settles at $0.45$--$0.50$, higher than LSTM-5's $0.40$--$0.50$ range.}}{107}{figure.caption.77}\protected@file@percent }
+\newlabel{fig:lstm7_learning}{{6.17}{107}{LSTM-7 learning curves. Early stopping at approximately 40 epochs---the fastest of the multivariate models, a warning sign rather than a positive indicator. Train MSE collapses to near-zero by epoch 3 (rapid memorisation). The train/val MSE gap is wider than LSTM-5 despite Dropout(0.1), confirming the 352K-parameter model is beginning to overfit on 2,078 training samples. Val RMSPE settles at $0.45$--$0.50$, higher than LSTM-5's $0.40$--$0.50$ range}{figure.caption.77}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.18}{\ignorespaces LSTM-7 validation forecast (orange): the most attenuated of all multivariate models. The January--March 2021 peak reaches only $\approx 0.36$ vs actual $\approx 0.55$, and the May--July 2021 second spike peaks at only $\approx 0.39$ vs actual $\approx 0.59$. The model has learned a heavily regularised, mean-reverting signal consistent with the model capacity far exceeding what the training data can support at Dropout(0.1).}}{107}{figure.caption.78}\protected@file@percent }
+\newlabel{fig:lstm7_val}{{6.18}{107}{LSTM-7 validation forecast (orange): the most attenuated of all multivariate models. The January--March 2021 peak reaches only $\approx 0.36$ vs actual $\approx 0.55$, and the May--July 2021 second spike peaks at only $\approx 0.39$ vs actual $\approx 0.59$. The model has learned a heavily regularised, mean-reverting signal consistent with the model capacity far exceeding what the training data can support at Dropout(0.1)}{figure.caption.78}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.18}{\ignorespaces Depth comparison: multivariate BiLSTM architectures.}}{107}{table.6.18}\protected@file@percent }
+\newlabel{tab:depth_comparison}{{6.18}{107}{Depth comparison: multivariate BiLSTM architectures}{table.6.18}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.12}Hyperparameter Grid Search}{108}{section.6.12}\protected@file@percent }
+\newlabel{sec:grid_search}{{6.12}{108}{Hyperparameter Grid Search}{section.6.12}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.12.1}Grid Design and Search Protocol}{108}{subsection.6.12.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.19}{\ignorespaces Hyperparameter grid search design.}}{108}{table.caption.79}\protected@file@percent }
+\newlabel{tab:grid_design}{{6.19}{108}{Hyperparameter grid search design}{table.caption.79}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.12.2}Grid Search Results}{109}{subsection.6.12.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.20}{\ignorespaces Complete grid search results sorted by validation RMSPE. All 16 combinations shown.}}{109}{table.caption.80}\protected@file@percent }
+\newlabel{tab:grid_results}{{6.20}{109}{Complete grid search results sorted by validation RMSPE. All 16 combinations shown}{table.caption.80}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.12.3}Key Findings: Batch Size, tanh Activation, Depth Interaction}{109}{subsection.6.12.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.12.4}Top-3 Full Training Results}{110}{subsection.6.12.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.19}{\ignorespaces Top-1 grid configuration: 2-Layer BiLSTM, tanh, dropout=0.1, batch=32. The forecast rises to $\approx 0.43$ in the January--March 2021 high-volatility regime, with improved directional responsiveness versus LSTM-5. Full-training Validation RMSPE $= 0.2077$, above the AVGARCH benchmark ($0.1976$).}}{110}{figure.caption.81}\protected@file@percent }
+\newlabel{fig:grid_top1}{{6.19}{110}{Top-1 grid configuration: 2-Layer BiLSTM, tanh, dropout=0.1, batch=32. The forecast rises to $\approx 0.43$ in the January--March 2021 high-volatility regime, with improved directional responsiveness versus LSTM-5. Full-training Validation RMSPE $= 0.2077$, above the AVGARCH benchmark ($0.1976$)}{figure.caption.81}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.20}{\ignorespaces Top-2 grid configuration: 3-Layer BiLSTM, relu, dropout=0.2, batch=32. The forecast peaks at $\approx 0.48$ in January--March 2021---the closest approximation to actual $\approx 0.55$ among the top-3. The May--July 2021 second spike is undershot ($\approx 0.37$ vs actual $\approx 0.59$). Full-training Validation RMSPE $= 0.2092$, above benchmark.}}{111}{figure.caption.82}\protected@file@percent }
+\newlabel{fig:grid_top2}{{6.20}{111}{Top-2 grid configuration: 3-Layer BiLSTM, relu, dropout=0.2, batch=32. The forecast peaks at $\approx 0.48$ in January--March 2021---the closest approximation to actual $\approx 0.55$ among the top-3. The May--July 2021 second spike is undershot ($\approx 0.37$ vs actual $\approx 0.59$). Full-training Validation RMSPE $= 0.2092$, above benchmark}{figure.caption.82}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.21}{\ignorespaces Top-3 grid configuration: 2-Layer BiLSTM, tanh, dropout=0.2, batch=32. The strongest full-training validation forecast: the orange line tracks actual future volatility with the smallest lag and best amplitude fidelity of all models tested. Full-training Validation RMSPE $= 0.1606$, beating both AVGARCH ($0.1976$) and LSTM-5 ($0.1872$).}}{111}{figure.caption.83}\protected@file@percent }
+\newlabel{fig:grid_top3}{{6.21}{111}{Top-3 grid configuration: 2-Layer BiLSTM, tanh, dropout=0.2, batch=32. The strongest full-training validation forecast: the orange line tracks actual future volatility with the smallest lag and best amplitude fidelity of all models tested. Full-training Validation RMSPE $= 0.1606$, beating both AVGARCH ($0.1976$) and LSTM-5 ($0.1872$)}{figure.caption.83}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.21}{\ignorespaces Top-3 grid configurations: grid estimate vs full-training validation RMSPE.}}{112}{table.caption.84}\protected@file@percent }
+\newlabel{tab:top3_results}{{6.21}{112}{Top-3 grid configurations: grid estimate vs full-training validation RMSPE}{table.caption.84}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.13}Final Neural Network Model --- Test Set Evaluation}{112}{section.6.13}\protected@file@percent }
+\newlabel{sec:final_nn}{{6.13}{112}{Final Neural Network Model --- Test Set Evaluation}{section.6.13}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.13.1}Final Architecture: 2-Layer BiLSTM, tanh, Dropout=0.2, batch=32}{112}{subsection.6.13.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.22}{\ignorespaces Final neural network model architecture.}}{112}{table.caption.85}\protected@file@percent }
+\newlabel{tab:final_arch}{{6.22}{112}{Final neural network model architecture}{table.caption.85}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.13.2}Retraining on Combined Train+Validation Data}{113}{subsection.6.13.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.13.3}Test Set Predictions and Descriptive Statistics}{113}{subsection.6.13.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6.23}{\ignorespaces Descriptive statistics of final model test set predictions vs actuals (raw unscaled volatility).}}{113}{table.caption.86}\protected@file@percent }
+\newlabel{tab:test_desc}{{6.23}{113}{Descriptive statistics of final model test set predictions vs actuals (raw unscaled volatility)}{table.caption.86}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.13.4}Test Set Forecasts and Performance Metrics}{114}{subsection.6.13.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6.22}{\ignorespaces Final LSTM model predictions over the most recent 365 days. The orange forecast tracks the blue target series throughout the validation window, and within the green shaded 30-day test region the orange and blue lines are nearly coincident. The Q1/Q2/Q3 conditional volatility reference lines confirm the test period sits near the historical median, a regime familiar from training.}}{114}{figure.caption.87}\protected@file@percent }
+\newlabel{fig:final_365}{{6.22}{114}{Final LSTM model predictions over the most recent 365 days. The orange forecast tracks the blue target series throughout the validation window, and within the green shaded 30-day test region the orange and blue lines are nearly coincident. The Q1/Q2/Q3 conditional volatility reference lines confirm the test period sits near the historical median, a regime familiar from training}{figure.caption.87}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6.23}{\ignorespaces Final LSTM model actual vs predicted volatility across the full sample (2014--2022). Training (green) closely tracks actual future volatility throughout 2014--2020, including all major regime transitions. Validation (orange) captures directional trends across the 2020--2021 high-volatility year. Test (purple) sits almost on top of the actual series within the 30-day test window, confirming strong generalisation.}}{114}{figure.caption.88}\protected@file@percent }
+\newlabel{fig:final_full}{{6.23}{114}{Final LSTM model actual vs predicted volatility across the full sample (2014--2022). Training (green) closely tracks actual future volatility throughout 2014--2020, including all major regime transitions. Validation (orange) captures directional trends across the 2020--2021 high-volatility year. Test (purple) sits almost on top of the actual series within the 30-day test window, confirming strong generalisation}{figure.caption.88}{}}
+\gdef \LT@xiv {\LT@entry 
+    {5}{133.47517pt}\LT@entry 
+    {1}{84.34033pt}\LT@entry 
+    {1}{89.95699pt}\LT@entry 
+    {1}{66.04863pt}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.24}{\ignorespaces Final LSTM model test set performance vs AVGARCH$(1,2)$ benchmark.}}{115}{table.caption.89}\protected@file@percent }
+\newlabel{tab:final_test}{{6.24}{115}{Final LSTM model test set performance vs AVGARCH$(1,2)$ benchmark}{table.caption.89}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.14}Summary of Neural Network Results}{115}{section.6.14}\protected@file@percent }
+\newlabel{sec:nn_summary}{{6.14}{115}{Summary of Neural Network Results}{section.6.14}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6.25}{\ignorespaces Complete model leaderboard ranked by Validation RMSPE.}}{115}{table.6.25}\protected@file@percent }
+\newlabel{tab:nn_leaderboard}{{6.25}{115}{Complete model leaderboard ranked by Validation RMSPE}{table.6.25}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {7}Comprehensive Model Comparison: Statistical vs Neural Networks}{118}{chapter.7}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\@writefile{toc}{\contentsline {section}{\numberline {7.1}Unified Model Leaderboard}{118}{section.7.1}\protected@file@percent }
+\newlabel{sec:leaderboard}{{7.1}{118}{Unified Model Leaderboard}{section.7.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.1.1}All Models Ranked by Validation RMSPE}{118}{subsection.7.1.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {7.1}{\ignorespaces Grouped bar chart of Validation RMSPE (top) and Validation RMSE (bottom) for all 18 models. Statistical models are shown in teal, neural network models in orange, and the best model (Top3 Grid BiLSTM) in gold. The dashed horizontal reference line marks the best model's value. All 18 models are sorted by Validation RMSPE in ascending order.}}{118}{figure.caption.90}\protected@file@percent }
+\newlabel{fig:comparison_bar}{{7.1}{118}{Grouped bar chart of Validation RMSPE (top) and Validation RMSE (bottom) for all 18 models. Statistical models are shown in teal, neural network models in orange, and the best model (Top3 Grid BiLSTM) in gold. The dashed horizontal reference line marks the best model's value. All 18 models are sorted by Validation RMSPE in ascending order}{figure.caption.90}{}}
+\gdef \LT@xv {\LT@entry 
+    {1}{43.25697pt}\LT@entry 
+    {1}{154.26378pt}\LT@entry 
+    {1}{84.34033pt}\LT@entry 
+    {1}{75.1181pt}\LT@entry 
+    {1}{66.04863pt}}
+\@writefile{lot}{\contentsline {table}{\numberline {7.1}{\ignorespaces Unified model leaderboard --- all 18 models ranked by Validation RMSPE (ascending). Statistical models in teal; neural network models in orange; baselines in grey.}}{119}{table.7.1}\protected@file@percent }
+\newlabel{tab:unified_leaderboard}{{7.1}{119}{Unified model leaderboard --- all 18 models ranked by Validation RMSPE (ascending). Statistical models in teal; neural network models in orange; baselines in grey}{table.7.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.1.2}Statistical vs Neural Network Category Analysis}{120}{subsection.7.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7.2}Best Statistical Model: AVGARCH(1,2)}{120}{section.7.2}\protected@file@percent }
+\newlabel{sec:best_stat}{{7.2}{120}{Best Statistical Model: AVGARCH(1,2)}{section.7.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2.1}Full Training History and Validation Performance}{120}{subsection.7.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2.2}Strengths and Limitations}{121}{subsection.7.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7.3}Best Neural Network Model: Top3 Grid BiLSTM}{122}{section.7.3}\protected@file@percent }
+\newlabel{sec:best_nn}{{7.3}{122}{Best Neural Network Model: Top3 Grid BiLSTM}{section.7.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.3.1}Full Training History and Validation Performance}{122}{subsection.7.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.3.2}Strengths and Limitations}{122}{subsection.7.3.2}\protected@file@percent }
+\gdef \LT@xvi {\LT@entry 
+    {5}{123.93774pt}\LT@entry 
+    {1}{84.34033pt}\LT@entry 
+    {1}{75.1181pt}\LT@entry 
+    {1}{89.95699pt}\LT@entry 
+    {1}{80.73476pt}}
+\@writefile{toc}{\contentsline {section}{\numberline {7.4}Head-to-Head Comparison}{123}{section.7.4}\protected@file@percent }
+\newlabel{sec:head_to_head}{{7.4}{123}{Head-to-Head Comparison}{section.7.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4.1}Validation and Test Performance Summary}{123}{subsection.7.4.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {7.2}{\ignorespaces Head-to-head performance comparison: best statistical model vs best neural network model.}}{123}{table.7.2}\protected@file@percent }
+\newlabel{tab:head_to_head}{{7.2}{123}{Head-to-head performance comparison: best statistical model vs best neural network model}{table.7.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4.2}Visual Comparison: Combined Forecast Plots}{124}{subsection.7.4.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {7.2}{\ignorespaces Best statistical model (green shades) and best neural network model (red shades) against actual future volatility (blue) across the full sample 2014--2022. Training, validation, and test splits are delineated by vertical lines and background shading. The NN training fit (dark red) hugs the actual series more tightly than the statistical training fit (dark green), which shows characteristic overshoot at volatility peaks.}}{124}{figure.caption.91}\protected@file@percent }
+\newlabel{fig:combined_full}{{7.2}{124}{Best statistical model (green shades) and best neural network model (red shades) against actual future volatility (blue) across the full sample 2014--2022. Training, validation, and test splits are delineated by vertical lines and background shading. The NN training fit (dark red) hugs the actual series more tightly than the statistical training fit (dark green), which shows characteristic overshoot at volatility peaks}{figure.caption.91}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7.3}{\ignorespaces Zoomed validation + test comparison: actual volatility (blue), neural network forecast (red), statistical forecast (teal), and current volatility input (grey). The vertical line marks the validation--test boundary; the pink shaded region is the 30-day test set. The NN forecast consistently tracks actual volatility more closely, while the TARCH forecast shows systematic overshoot during high-volatility episodes (January--March 2021, May 2021).}}{124}{figure.caption.92}\protected@file@percent }
+\newlabel{fig:combined_zoom}{{7.3}{124}{Zoomed validation + test comparison: actual volatility (blue), neural network forecast (red), statistical forecast (teal), and current volatility input (grey). The vertical line marks the validation--test boundary; the pink shaded region is the 30-day test set. The NN forecast consistently tracks actual volatility more closely, while the TARCH forecast shows systematic overshoot during high-volatility episodes (January--March 2021, May 2021)}{figure.caption.92}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4.3}Forecast Style Contrast: Reactivity vs Smoothness}{125}{subsection.7.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7.5}Key Drivers of Neural Network Superiority}{125}{section.7.5}\protected@file@percent }
+\newlabel{sec:nn_drivers}{{7.5}{125}{Key Drivers of Neural Network Superiority}{section.7.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.5.1}Impact of Multivariate Features}{125}{subsection.7.5.1}\protected@file@percent }
+\gdef \LT@xvii {\LT@entry 
+    {5}{54.91347pt}\LT@entry 
+    {5}{156.31937pt}\LT@entry 
+    {1}{84.34033pt}\LT@entry 
+    {5}{48.09698pt}}
+\@writefile{lot}{\contentsline {table}{\numberline {7.3}{\ignorespaces Isolated impact of multivariate features on validation RMSPE. All other architecture components are held constant.}}{126}{table.7.3}\protected@file@percent }
+\newlabel{tab:feature_impact}{{7.3}{126}{Isolated impact of multivariate features on validation RMSPE. All other architecture components are held constant}{table.7.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.5.2}Role of BatchNormalization and Regularisation}{126}{subsection.7.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.5.3}Hyperparameter Sensitivity Analysis}{127}{subsection.7.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7.6}Chapter Summary}{128}{section.7.6}\protected@file@percent }
+\newlabel{sec:comparison_summary}{{7.6}{128}{Chapter Summary}{section.7.6}{}}
+\@writefile{toc}{\contentsline {chapter}{References}{129}{chapter*.93}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {A}Source Code}{131}{appendix.A}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{app:code}{{A}{131}{Source Code}{appendix.A}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {A.1}Repository}{131}{section.A.1}\protected@file@percent }
+\gdef \LT@xviii {\LT@entry 
+    {1}{43.25697pt}\LT@entry 
+    {1}{84.34033pt}\LT@entry 
+    {1}{75.1181pt}\LT@entry 
+    {1}{211.16928pt}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {B}Model Performance Summary Tables}{132}{appendix.B}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{app:perf}{{B}{132}{Model Performance Summary Tables}{appendix.B}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {B.1}Complete Validation Leaderboard}{132}{section.B.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {B.1}{\ignorespaces All 18 models ranked by Validation RMSPE. Models labelled [TEST] are test-set evaluation entries and are excluded from the validation ranking.}}{132}{table.B.1}\protected@file@percent }
+\newlabel{tab:app_leaderboard}{{B.1}{132}{All 18 models ranked by Validation RMSPE. Models labelled [TEST] are test-set evaluation entries and are excluded from the validation ranking}{table.B.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {B.2}Final Model Test Set Comparison}{133}{section.B.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {B.2}{\ignorespaces Test set performance of the best statistical and best neural network models on the 30-day held-out test set (25 July -- 23 August 2021).}}{133}{table.caption.94}\protected@file@percent }
+\newlabel{tab:app_test}{{B.2}{133}{Test set performance of the best statistical and best neural network models on the 30-day held-out test set (25 July -- 23 August 2021)}{table.caption.94}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {B.3}GARCH-Family Information Criteria}{133}{section.B.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {B.3}{\ignorespaces Log-likelihood, AIC, and BIC for all GARCH-family models estimated on the training set (2,107 observations).}}{133}{table.caption.95}\protected@file@percent }
+\newlabel{tab:app_garch_ic}{{B.3}{133}{Log-likelihood, AIC, and BIC for all GARCH-family models estimated on the training set (2,107 observations)}{table.caption.95}{}}
+\gdef \@abspage@last{134}

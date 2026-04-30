@@ -1,0 +1,176 @@
+\contentsline {chapter}{Abstract}{5}{section*.1}%
+\contentsline {chapter}{List of Figures}{6}{section*.3}%
+\contentsline {chapter}{List of Tables}{12}{section*.5}%
+\contentsline {chapter}{\numberline {1}Introduction}{21}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Background and Motivation}{21}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Bitcoin as a Financial Asset}{21}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Importance of Volatility Forecasting}{22}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Types of Volatility}{23}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Research Objectives}{23}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Scope and Limitations}{24}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Organisation of the Report}{25}{section.1.7}%
+\contentsline {chapter}{\numberline {2}Literature Review}{26}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Volatility Modelling in Financial Markets}{26}{section.2.1}%
+\contentsline {section}{\numberline {2.2}GARCH-Family Models}{27}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Neural Networks in Financial Forecasting}{28}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Bitcoin Volatility: Stylized Facts and Prior Studies}{29}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Comparison of Statistical and Deep Learning Approaches}{29}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Research Gap and Contribution}{30}{section.2.6}%
+\contentsline {chapter}{\numberline {3}Data Description and Exploratory Analysis}{32}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Data Source and Collection}{32}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Bitcoin Price Data via \texttt {yfinance}}{32}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Sample Period and Frequency}{33}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Data Integrity Checks}{33}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Missing Date Verification}{33}{subsection.3.2.1}%
+\contentsline {section}{\numberline {3.3}Return Computation}{33}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Daily Percentage Returns}{33}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Log Returns}{34}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Mathematical Relationship Between the Two Measures}{34}{subsection.3.3.3}%
+\contentsline {section}{\numberline {3.4}Descriptive Statistics}{34}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Distribution Analysis}{35}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Skewness and Kurtosis}{36}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Deviation from Normality}{36}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}Volatility Clustering in Returns}{36}{subsection.3.5.3}%
+\contentsline {section}{\numberline {3.6}Realized Volatility Estimation}{37}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}Definition and Formula}{37}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2}Rolling Window Selection}{37}{subsection.3.6.2}%
+\contentsline {subsection}{\numberline {3.6.3}Comparison Across Window Sizes (7, 30, 60, 180, 365 Days)}{38}{subsection.3.6.3}%
+\contentsline {subsection}{\numberline {3.6.4}Target Variable Construction}{39}{subsection.3.6.4}%
+\contentsline {section}{\numberline {3.7}Temporal Patterns in Realized Volatility}{40}{section.3.7}%
+\contentsline {subsection}{\numberline {3.7.1}Monthly Distribution}{40}{subsection.3.7.1}%
+\contentsline {subsection}{\numberline {3.7.2}Year-wise Distribution}{41}{subsection.3.7.2}%
+\contentsline {subsection}{\numberline {3.7.3}Distribution of Daily Realized Volatility}{42}{subsection.3.7.3}%
+\contentsline {chapter}{\numberline {4}Methodology}{43}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Problem Formulation}{43}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Supervised Learning Framework}{43}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Input and Target Variable Definition}{43}{subsection.4.1.2}%
+\contentsline {section}{\numberline {4.2}Train--Validation--Test Split}{44}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Splitting Strategy and Rationale}{44}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Temporal Boundaries}{45}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Split Proportions}{45}{subsection.4.2.3}%
+\contentsline {section}{\numberline {4.3}Data Preprocessing}{46}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Feature Normalization using MinMaxScaler}{46}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Scaling Methodology and Justification}{47}{subsection.4.3.2}%
+\contentsline {section}{\numberline {4.4}Performance Metrics}{48}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Root Mean Squared Error (RMSE)}{48}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Root Mean Squared Percentage Error (RMSPE)}{48}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}Rationale for Prioritizing RMSPE}{49}{subsection.4.4.3}%
+\contentsline {chapter}{\numberline {5}Statistical Models: Implementation and Results}{50}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Baseline Models}{50}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Mean Baseline}{50}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Random Walk Naive Model}{51}{subsection.5.1.2}%
+\contentsline {section}{\numberline {5.2}Pre-Estimation Diagnostics}{52}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Stationarity Testing: Augmented Dickey--Fuller Test}{52}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Autocorrelation Analysis: ACF and PACF of Returns}{53}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Justification for Direct GARCH Modelling}{54}{subsection.5.2.3}%
+\contentsline {subsection}{\numberline {5.2.4}ARCH Effect Testing: Engle's LM Test}{55}{subsection.5.2.4}%
+\contentsline {subsection}{\numberline {5.2.5}ACF and PACF of Squared Returns: GARCH Order Selection}{56}{subsection.5.2.5}%
+\contentsline {section}{\numberline {5.3}Exploratory High-Order GARCH(7,7)}{57}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Motivation and Findings}{57}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Justification for Reduction to GARCH(1,1)}{58}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}GARCH(1,1) with Normal Distribution}{59}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Model Specification}{59}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}Parameter Estimates and Volatility Persistence}{59}{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}Forecasting Strategy: Expanding Window}{60}{subsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.4.4}Forecasting Results and Performance}{61}{subsection.5.4.4}%
+\contentsline {subsection}{\numberline {5.4.5}Residual Diagnostics}{62}{subsection.5.4.5}%
+\contentsline {section}{\numberline {5.5}Sign Bias Test and Leverage Effect Assessment}{63}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Test Methodology}{63}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}Results}{63}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}Implications for Model Selection}{64}{subsection.5.5.3}%
+\contentsline {section}{\numberline {5.6}GJR-GARCH(1,1,1) with Skewed Student-\textit {t} Distribution}{65}{section.5.6}%
+\contentsline {subsection}{\numberline {5.6.1}Model Specification}{65}{subsection.5.6.1}%
+\contentsline {subsection}{\numberline {5.6.2}Parameter Estimates and Persistence}{65}{subsection.5.6.2}%
+\contentsline {subsection}{\numberline {5.6.3}Analytical Forecasting and Performance}{66}{subsection.5.6.3}%
+\contentsline {section}{\numberline {5.7}TARCH(1,1) with Skewed Student-\textit {t} Distribution}{67}{section.5.7}%
+\contentsline {subsection}{\numberline {5.7.1}Model Specification}{67}{subsection.5.7.1}%
+\contentsline {subsection}{\numberline {5.7.2}Parameter Estimates}{68}{subsection.5.7.2}%
+\contentsline {subsection}{\numberline {5.7.3}Bootstrap vs Simulation Forecasting}{69}{subsection.5.7.3}%
+\contentsline {subsection}{\numberline {5.7.4}Forecasting Results and Performance Comparison}{70}{subsection.5.7.4}%
+\contentsline {section}{\numberline {5.8}TARCH Hyperparameter Tuning}{72}{section.5.8}%
+\contentsline {subsection}{\numberline {5.8.1}Grid Search over (p, q, o) Combinations}{72}{subsection.5.8.1}%
+\contentsline {subsection}{\numberline {5.8.2}Selection Criteria: RMSPE, BIC, and Log-Likelihood}{73}{subsection.5.8.2}%
+\contentsline {subsection}{\numberline {5.8.3}Optimal Configuration: TARCH(1,2,0)}{73}{subsection.5.8.3}%
+\contentsline {section}{\numberline {5.9}Final Statistical Model: AVGARCH(1,2) / TARCH(1,2,0)}{74}{section.5.9}%
+\contentsline {subsection}{\numberline {5.9.1}Model Classification and Parameter Estimates}{74}{subsection.5.9.1}%
+\contentsline {subsection}{\numberline {5.9.2}Validation Forecast Performance}{76}{subsection.5.9.2}%
+\contentsline {subsection}{\numberline {5.9.3}Validation and Test Set Performance}{77}{subsection.5.9.3}%
+\contentsline {subsection}{\numberline {5.9.4}Scaling Considerations in GARCH Evaluation}{79}{subsection.5.9.4}%
+\contentsline {section}{\numberline {5.10}Summary of Statistical Model Results}{79}{section.5.10}%
+\contentsline {chapter}{\numberline {6}Neural Network Models: Implementation and Results}{81}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Motivation for Neural Networks}{81}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Input Construction and Forecasting Framework}{82}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}\texttt {windowed\_dataset()} Function}{82}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}\texttt {forecast()} and \texttt {forecast\_multi()} Functions}{82}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Scaling with \texttt {scaler\_vol}}{83}{subsection.6.2.3}%
+\contentsline {section}{\numberline {6.3}Simple Fully Connected Network (Linear Regression Baseline)}{83}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}Architecture and Training}{83}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Validation Forecast and Performance}{85}{subsection.6.3.2}%
+\contentsline {section}{\numberline {6.4}Univariate LSTM --- 1 Layer (20 Units)}{86}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}LSTM Theory}{86}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Architecture and Training Configuration}{87}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Training Behaviour}{87}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Validation Forecast and Performance}{88}{subsection.6.4.4}%
+\contentsline {section}{\numberline {6.5}Univariate 2-Layer Bidirectional LSTM (32/16 Units)}{89}{section.6.5}%
+\contentsline {subsection}{\numberline {6.5.1}Architecture and Design Rationale}{89}{subsection.6.5.1}%
+\contentsline {subsection}{\numberline {6.5.2}Training Behaviour}{90}{subsection.6.5.2}%
+\contentsline {subsection}{\numberline {6.5.3}Validation Forecast and Performance}{91}{subsection.6.5.3}%
+\contentsline {section}{\numberline {6.6}Conv1D + 2-Layer Bidirectional LSTM}{92}{section.6.6}%
+\contentsline {subsection}{\numberline {6.6.1}Architecture and Motivation}{92}{subsection.6.6.1}%
+\contentsline {subsection}{\numberline {6.6.2}Training Behaviour}{93}{subsection.6.6.2}%
+\contentsline {subsection}{\numberline {6.6.3}Performance and Failure Analysis}{93}{subsection.6.6.3}%
+\contentsline {section}{\numberline {6.7}Learning Rate Tuning with SGD Optimiser}{95}{section.6.7}%
+\contentsline {subsection}{\numberline {6.7.1}LR Finder Methodology}{95}{subsection.6.7.1}%
+\contentsline {subsection}{\numberline {6.7.2}Training Instability and Performance Degradation}{96}{subsection.6.7.2}%
+\contentsline {subsection}{\numberline {6.7.3}Summary of Univariate LSTM Results}{97}{subsection.6.7.3}%
+\contentsline {section}{\numberline {6.8}Multivariate Feature Engineering}{98}{section.6.8}%
+\contentsline {subsection}{\numberline {6.8.1}Feature Set: Construction and Rationale}{98}{subsection.6.8.1}%
+\contentsline {subsection}{\numberline {6.8.2}Feature Analysis and Distributional Properties}{99}{subsection.6.8.2}%
+\contentsline {subsection}{\numberline {6.8.3}\texttt {forecast\_multi()} and Input Construction}{100}{subsection.6.8.3}%
+\contentsline {section}{\numberline {6.9}Multivariate 2-Layer Bidirectional LSTM with Dropout}{101}{section.6.9}%
+\contentsline {subsection}{\numberline {6.9.1}Architecture with BatchNormalization}{101}{subsection.6.9.1}%
+\contentsline {subsection}{\numberline {6.9.2}Training Behaviour and In-Sample Fit}{102}{subsection.6.9.2}%
+\contentsline {subsection}{\numberline {6.9.3}Validation Performance --- First Model to Beat TARCH Benchmark}{103}{subsection.6.9.3}%
+\contentsline {section}{\numberline {6.10}Multivariate 3-Layer Bidirectional LSTM (64/32/16 Units)}{104}{section.6.10}%
+\contentsline {subsection}{\numberline {6.10.1}Architecture and Depth Extension}{104}{subsection.6.10.1}%
+\contentsline {subsection}{\numberline {6.10.2}Training Behaviour and Performance Regression}{104}{subsection.6.10.2}%
+\contentsline {section}{\numberline {6.11}Multivariate 4-Layer Bidirectional LSTM (128/64/32/16 Units)}{106}{section.6.11}%
+\contentsline {subsection}{\numberline {6.11.1}Over-Parameterisation and Diminishing Returns}{106}{subsection.6.11.1}%
+\contentsline {subsection}{\numberline {6.11.2}Training Behaviour and Performance Regression}{107}{subsection.6.11.2}%
+\contentsline {section}{\numberline {6.12}Hyperparameter Grid Search}{108}{section.6.12}%
+\contentsline {subsection}{\numberline {6.12.1}Grid Design and Search Protocol}{108}{subsection.6.12.1}%
+\contentsline {subsection}{\numberline {6.12.2}Grid Search Results}{109}{subsection.6.12.2}%
+\contentsline {subsection}{\numberline {6.12.3}Key Findings: Batch Size, tanh Activation, Depth Interaction}{109}{subsection.6.12.3}%
+\contentsline {subsection}{\numberline {6.12.4}Top-3 Full Training Results}{110}{subsection.6.12.4}%
+\contentsline {section}{\numberline {6.13}Final Neural Network Model --- Test Set Evaluation}{112}{section.6.13}%
+\contentsline {subsection}{\numberline {6.13.1}Final Architecture: 2-Layer BiLSTM, tanh, Dropout=0.2, batch=32}{112}{subsection.6.13.1}%
+\contentsline {subsection}{\numberline {6.13.2}Retraining on Combined Train+Validation Data}{113}{subsection.6.13.2}%
+\contentsline {subsection}{\numberline {6.13.3}Test Set Predictions and Descriptive Statistics}{113}{subsection.6.13.3}%
+\contentsline {subsection}{\numberline {6.13.4}Test Set Forecasts and Performance Metrics}{114}{subsection.6.13.4}%
+\contentsline {section}{\numberline {6.14}Summary of Neural Network Results}{115}{section.6.14}%
+\contentsline {chapter}{\numberline {7}Comprehensive Model Comparison: Statistical vs Neural Networks}{118}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Unified Model Leaderboard}{118}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}All Models Ranked by Validation RMSPE}{118}{subsection.7.1.1}%
+\contentsline {subsection}{\numberline {7.1.2}Statistical vs Neural Network Category Analysis}{120}{subsection.7.1.2}%
+\contentsline {section}{\numberline {7.2}Best Statistical Model: AVGARCH(1,2)}{120}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Full Training History and Validation Performance}{120}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}Strengths and Limitations}{121}{subsection.7.2.2}%
+\contentsline {section}{\numberline {7.3}Best Neural Network Model: Top3 Grid BiLSTM}{122}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Full Training History and Validation Performance}{122}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}Strengths and Limitations}{122}{subsection.7.3.2}%
+\contentsline {section}{\numberline {7.4}Head-to-Head Comparison}{123}{section.7.4}%
+\contentsline {subsection}{\numberline {7.4.1}Validation and Test Performance Summary}{123}{subsection.7.4.1}%
+\contentsline {subsection}{\numberline {7.4.2}Visual Comparison: Combined Forecast Plots}{124}{subsection.7.4.2}%
+\contentsline {subsection}{\numberline {7.4.3}Forecast Style Contrast: Reactivity vs Smoothness}{125}{subsection.7.4.3}%
+\contentsline {section}{\numberline {7.5}Key Drivers of Neural Network Superiority}{125}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}Impact of Multivariate Features}{125}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}Role of BatchNormalization and Regularisation}{126}{subsection.7.5.2}%
+\contentsline {subsection}{\numberline {7.5.3}Hyperparameter Sensitivity Analysis}{127}{subsection.7.5.3}%
+\contentsline {section}{\numberline {7.6}Chapter Summary}{128}{section.7.6}%
+\contentsline {chapter}{References}{129}{chapter*.93}%
+\contentsline {chapter}{\numberline {A}Source Code}{131}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Repository}{131}{section.A.1}%
+\contentsline {chapter}{\numberline {B}Model Performance Summary Tables}{132}{appendix.B}%
+\contentsline {section}{\numberline {B.1}Complete Validation Leaderboard}{132}{section.B.1}%
+\contentsline {section}{\numberline {B.2}Final Model Test Set Comparison}{133}{section.B.2}%
+\contentsline {section}{\numberline {B.3}GARCH-Family Information Criteria}{133}{section.B.3}%

@@ -1,0 +1,63 @@
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Descriptive statistics for daily percentage returns and log returns (2,538 observations).}}{35}{table.caption.9}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Train--validation--test split boundaries.}}{45}{table.caption.16}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {5.1}{\ignorespaces Mean Baseline performance on the validation set.}}{51}{table.caption.21}%
+\contentsline {table}{\numberline {5.2}{\ignorespaces Baseline model performance on the validation set.}}{52}{table.caption.23}%
+\contentsline {table}{\numberline {5.3}{\ignorespaces ADF test results for the return series.}}{53}{table.caption.24}%
+\contentsline {table}{\numberline {5.4}{\ignorespaces Ljung--Box test for serial correlation in training returns.}}{54}{table.caption.26}%
+\contentsline {table}{\numberline {5.5}{\ignorespaces ARIMA$(0,0,0)$ estimation results on the training set.}}{54}{table.caption.27}%
+\contentsline {table}{\numberline {5.6}{\ignorespaces ARCH-LM test results on the training return series (5 lags).}}{56}{table.caption.29}%
+\contentsline {table}{\numberline {5.7}{\ignorespaces GARCH$(7,7)$ parameter estimates on the training set. Only $\alpha _1$ is statistically significant; all remaining ARCH and GARCH terms are redundant.}}{57}{table.5.7}%
+\contentsline {table}{\numberline {5.8}{\ignorespaces Model comparison: GARCH$(1,1)$ vs GARCH$(7,7)$.}}{58}{table.caption.31}%
+\contentsline {table}{\numberline {5.9}{\ignorespaces GARCH$(1,1)$ estimation results on the training set (Normal distribution, Constant Mean).}}{60}{table.caption.32}%
+\contentsline {table}{\numberline {5.10}{\ignorespaces GARCH$(1,1)$ validation performance relative to baselines.}}{61}{table.caption.34}%
+\contentsline {table}{\numberline {5.11}{\ignorespaces Sign Bias Test results on GARCH$(1,1)$ standardized residuals.}}{64}{table.caption.37}%
+\contentsline {table}{\numberline {5.12}{\ignorespaces GJR-GARCH$(1,1,1)$ estimation results (Skewed Student-$t$, Constant Mean).}}{65}{table.5.12}%
+\contentsline {table}{\numberline {5.13}{\ignorespaces Cumulative validation performance up to GJR-GARCH.}}{66}{table.5.13}%
+\contentsline {table}{\numberline {5.14}{\ignorespaces TARCH$(1,1)$ estimation results (Skewed Student-$t$, Constant Mean).}}{68}{table.caption.39}%
+\contentsline {table}{\numberline {5.15}{\ignorespaces Bootstrap vs Simulation forecasting comparison for TARCH$(1,1)$.}}{69}{table.5.15}%
+\contentsline {table}{\numberline {5.16}{\ignorespaces Cumulative validation performance including TARCH$(1,1)$ variants.}}{71}{table.5.16}%
+\contentsline {table}{\numberline {5.17}{\ignorespaces AVGARCH$(1,2)$ / TARCH$(1,2,0)$ estimation results (Skewed Student-$t$, Constant Mean, training set).}}{75}{table.caption.43}%
+\contentsline {table}{\numberline {5.18}{\ignorespaces Information criteria across all GARCH-family models.}}{76}{table.5.18}%
+\contentsline {table}{\numberline {5.19}{\ignorespaces Complete validation performance leaderboard for all statistical models.}}{77}{table.caption.45}%
+\contentsline {table}{\numberline {5.20}{\ignorespaces AVGARCH$(1,2)$ test set performance.}}{79}{table.caption.48}%
+\contentsline {table}{\numberline {5.21}{\ignorespaces Complete statistical model leaderboard (Validation RMSPE, ascending). Test metrics shown for the final model only.}}{80}{table.5.21}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {6.1}{\ignorespaces Key design decisions in the neural network forecasting pipeline.}}{83}{table.caption.49}%
+\contentsline {table}{\numberline {6.2}{\ignorespaces Simple Fully Connected Network architecture.}}{84}{table.caption.50}%
+\contentsline {table}{\numberline {6.3}{\ignorespaces Simple FCN validation performance relative to benchmarks.}}{85}{table.caption.53}%
+\contentsline {table}{\numberline {6.4}{\ignorespaces Univariate LSTM-1 (20 units) architecture.}}{87}{table.caption.54}%
+\contentsline {table}{\numberline {6.5}{\ignorespaces LSTM-1 validation performance relative to benchmarks.}}{88}{table.6.5}%
+\contentsline {table}{\numberline {6.6}{\ignorespaces Univariate 2-Layer BiLSTM (32/16 units) architecture.}}{90}{table.caption.57}%
+\contentsline {table}{\numberline {6.7}{\ignorespaces Cumulative NN performance leaderboard through LSTM-2.}}{91}{table.caption.60}%
+\contentsline {table}{\numberline {6.8}{\ignorespaces Conv1D + 2-Layer BiLSTM architecture.}}{92}{table.6.8}%
+\contentsline {table}{\numberline {6.9}{\ignorespaces Cumulative NN performance leaderboard through Conv1D + BiLSTM.}}{94}{table.caption.63}%
+\contentsline {table}{\numberline {6.10}{\ignorespaces Cumulative NN performance leaderboard through SGD experiment.}}{97}{table.caption.67}%
+\contentsline {table}{\numberline {6.11}{\ignorespaces Summary of univariate LSTM architectures.}}{98}{table.caption.68}%
+\contentsline {table}{\numberline {6.12}{\ignorespaces Multivariate feature set construction and rationale.}}{98}{table.6.12}%
+\contentsline {table}{\numberline {6.13}{\ignorespaces MV 2-Layer BiLSTM with Dropout (LSTM-5) architecture.}}{101}{table.caption.70}%
+\contentsline {table}{\numberline {6.14}{\ignorespaces LSTM-5 validation performance relative to benchmarks and prior NNs.}}{103}{table.caption.73}%
+\contentsline {table}{\numberline {6.15}{\ignorespaces MV 3-Layer BiLSTM (LSTM-6) architecture.}}{104}{table.6.15}%
+\contentsline {table}{\numberline {6.16}{\ignorespaces LSTM-6 performance showing depth-induced regression from LSTM-5.}}{105}{table.6.16}%
+\contentsline {table}{\numberline {6.17}{\ignorespaces MV 4-Layer BiLSTM (LSTM-7) architecture.}}{106}{table.caption.76}%
+\contentsline {table}{\numberline {6.18}{\ignorespaces Depth comparison: multivariate BiLSTM architectures.}}{107}{table.6.18}%
+\contentsline {table}{\numberline {6.19}{\ignorespaces Hyperparameter grid search design.}}{108}{table.caption.79}%
+\contentsline {table}{\numberline {6.20}{\ignorespaces Complete grid search results sorted by validation RMSPE. All 16 combinations shown.}}{109}{table.caption.80}%
+\contentsline {table}{\numberline {6.21}{\ignorespaces Top-3 grid configurations: grid estimate vs full-training validation RMSPE.}}{112}{table.caption.84}%
+\contentsline {table}{\numberline {6.22}{\ignorespaces Final neural network model architecture.}}{112}{table.caption.85}%
+\contentsline {table}{\numberline {6.23}{\ignorespaces Descriptive statistics of final model test set predictions vs actuals (raw unscaled volatility).}}{113}{table.caption.86}%
+\contentsline {table}{\numberline {6.24}{\ignorespaces Final LSTM model test set performance vs AVGARCH$(1,2)$ benchmark.}}{115}{table.caption.89}%
+\contentsline {table}{\numberline {6.25}{\ignorespaces Complete model leaderboard ranked by Validation RMSPE.}}{115}{table.6.25}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {7.1}{\ignorespaces Unified model leaderboard --- all 18 models ranked by Validation RMSPE (ascending). Statistical models in teal; neural network models in orange; baselines in grey.}}{119}{table.7.1}%
+\contentsline {table}{\numberline {7.2}{\ignorespaces Head-to-head performance comparison: best statistical model vs best neural network model.}}{123}{table.7.2}%
+\contentsline {table}{\numberline {7.3}{\ignorespaces Isolated impact of multivariate features on validation RMSPE. All other architecture components are held constant.}}{126}{table.7.3}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {B.1}{\ignorespaces All 18 models ranked by Validation RMSPE. Models labelled [TEST] are test-set evaluation entries and are excluded from the validation ranking.}}{132}{table.B.1}%
+\contentsline {table}{\numberline {B.2}{\ignorespaces Test set performance of the best statistical and best neural network models on the 30-day held-out test set (25 July -- 23 August 2021).}}{133}{table.caption.94}%
+\contentsline {table}{\numberline {B.3}{\ignorespaces Log-likelihood, AIC, and BIC for all GARCH-family models estimated on the training set (2,107 observations).}}{133}{table.caption.95}%
